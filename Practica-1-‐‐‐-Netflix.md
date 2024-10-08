@@ -1,4 +1,4 @@
-### Proyecto Netflix 
+## Proyecto Netflix 
  Empresa onix
 
 somos una empresa de desarrollo de software que crea soluciones innovadoras para el entretenimiento digital. Nuestra misión es ofrecer plataformas robustas y escalables para el streaming, con la visión de liderar el desarrollo de aplicaciones web centradas en la experiencia del usuario
@@ -172,3 +172,115 @@ Criterios de Aceptación:
 * 	Notificación clara en caso de error al obtener la lista (por ejemplo, si hay un error del servidor).
 
 >La inclusión de la Historia de Usuario 6: en la plataforma de streaming responde a la necesidad del administrador de actualizar el catálogo, asegurando que los usuarios accedan a un contenido diverso y atractivo. Para ello, se permitirá la creación de nuevos contenidos mediante una solicitud a la base de datos y un formulario de ingreso de datos. Se notificará al administrador con un mensaje de éxito tras la creación, y se llevará a cabo una validación de los datos ingresados, manejando errores adecuadamente, lo que garantiza un proceso ágil y seguro
+
+Historia de Usuario 8 : Ver un contenido específico
+
+Como usuario registrado,
+
+me gustaría poder ver los  contenido específico por su genero o tipo o palabras clave com su titulo,
+
+para ver el producto (serie o pelicula o ducumental).
+
+Criterios de Aceptación:
+
+* 	El usuario puede acceder a los detalles del contenido al hacer clic en el título.
+* 	Se muestra información como título, género, sinopsis y duración.
+* 	El usuario puede filtrar contenidos por género o tipo.
+* 	Es fácil regresar a la lista de contenidos desde la página de detalles.
+* 	Se muestra un mensaje si el contenido no se encuentra
+
+>La inclusión de la Historia de Usuario 8: se fundamenta en la necesidad de los usuarios registrados de acceder fácilmente a la información detallada sobre películas, series o documentales que les interesen. Al hacer clic en un título, los usuarios podrán visualizar información relevante como el título, género, sinopsis y duración del contenido, lo que enriquecerá su experiencia. También se permitirá filtrar contenidos por género o tipo, facilitando la búsqueda. Además, se garantiza una navegación sencilla al poder regresar fácilmente a la lista de contenidos y se mostrará un mensaje claro si el contenido no se encuentra, asegurando así una experiencia de usuario fluida y eficiente.
+
+Historia de Usuario 9: Actualizar un contenido
+
+Como administrador de la aplicación,
+
+me gustaría poder actualizar la información de un contenido existente,
+
+para asegurar que los datos sean precisos y estén al día.
+
+Criterios de Aceptación:
+
+* 	Opción de actualizar un contenido mediante una solicitud ala base da daro.
+* 	La solicitud debe incluir los nuevos datos en formulario.
+* 	Notificación clara de éxito o fallo tras intentar actualizar el contenido .
+* 	Validación de los datos proporcionados.
+
+>La decisión de incluir la Historia de Usuario 9: aparece necesidad del administrador de mantener la precisión y actualidad de la información sobre los contenidos disponibles. Esto es fundamental para asegurar que los usuarios tengan acceso a datos confiables y relevantes. Los criterios de aceptación aseguran que el administrador pueda realizar la actualización de contenido de manera efectiva, incluyendo la opción de enviar una solicitud a la base de datos con un formulario que contenga los nuevos datos, junto con una validación de los datos proporcionados, lo que garantiza un proceso transparente y eficaz.
+
+Historia de Usuario 10: Selección de Métodos de Pago
+
+Como usuario,
+
+me gustaría poder seleccionar entre diferentes métodos de pago al suscribirme,
+
+para elegir la opción que mejor me convenga.
+
+Criterios de Aceptación:
+
+* 	Opción para seleccionar entre múltiples métodos de pago (tarjeta de crédito, débito, PayPal, etc.).
+* 	Proceso de entrada de información de pago que garantice la seguridad de los datos del usuario, utilizando cifrado y cumplimiento de normativas.
+* 	Confirmación visual de que el método de pago ha sido agregado correctamente, mostrando un resumen de la información.
+* 	Opción para guardar métodos de pago para futuras suscripciones o renovaciones, con posibilidad de editar o eliminar.
+* 	Notificación clara sobre la expiración o problemas con el método de pago seleccionado, incluyendo alertas antes de que expire.
+* 	Opción para cambiar o eliminar métodos de pago en cualquier momento desde la configuración de la cuenta.
+* 	Información visible sobre cualquier tarifa asociada con el método de pago elegido, con claridad sobre los costos adicionales.
+
+>La decisión de incluir la Historia de Usuario 10 : surge de la necesidad de ofrecer a los usuarios flexibilidad y conveniencia al suscribirse. Permitir la selección entre múltiples métodos de pago es fundamental para satisfacer las preferencias de los usuarios y fomentar su lealtad. Los criterios de aceptación garantizan una experiencia segura y eficiente en la gestión de pagos, incluyendo un proceso que asegura la protección de los datos mediante cifrado y cumplimiento normativo
+
+Historia de Usuario 11 : Cancelación o Pausa de Suscripción
+
+Como usuario suscrito,
+
+me gustaría poder cancelar o pausar mi suscripción en cualquier momento,
+
+para tener control total sobre mis pagos y el estado de mi cuenta.
+
+Criterios de Aceptación:
+
+* 	Opción para cancelar la suscripción desde la configuración de la cuenta, con un aviso claro de la acción.
+* 	Opción para pausar la suscripción por un período definido, con la opción de reactivarla automáticamente o manualmente al finalizar el periodo de pausa.
+* 	Notificación visual que confirme la cancelación o pausa de la suscripción, proporcionando detalles sobre el estado.
+* 	Confirmación de la fecha de finalización de la suscripción activa antes de la cancelación, con información sobre el acceso hasta esa fecha.
+* 	Notificaciones sobre el estado de la suscripción pausada o cancelada, incluyendo recordatorios para reactivar antes de la fecha límite.
+* 	Posibilidad de reanudar la suscripción sin perder la información de perfil ni el historial de visualización, garantizando una experiencia continua al volver.
+
+>La decisión de incluir la Historia de Usuario 11 en la plataforma de streaming responde a la necesidad de otorgar a los usuarios control total sobre sus pagos y el estado de su cuenta. Facilitar la opción de cancelar o pausar la suscripción en cualquier momento es esencial para fomentar la satisfacción y la lealtad del usuario. Los criterios de aceptación aseguran una experiencia transparente y fácil de usar, incluyendo notificaciones claras sobre la cancelación o pausa de la suscripción, así como confirmaciones sobre el estado y fecha de finalización.
+
+Historia de Usuario 12: Visualización de Contenido
+
+Como usuario,
+
+me gustaría poder visualizar el contenido de forma sencilla y fácil de comprender,
+
+para navegar y seleccionar lo que deseo ver sin complicaciones.
+
+Criterios de Aceptación:
+
+* 	Interfaz de usuario intuitiva y atractiva, similar a la de Netflix.
+* 	Presentación de contenido en forma de tarjetas, mostrando el título, la imagen y la duración.
+* 	Opción de filtrar contenido por género, popularidad y recomendaciones.
+* 	Acceso rápido a los detalles del contenido al hacer clic en la tarjeta.
+* 	Visualización de un resumen o sinopsis al seleccionar un contenido.
+* 	Funcionalidad de búsqueda eficiente para encontrar rápidamente títulos específicos.
+* 	Opción para marcar contenido como "me gusta" o añadir a la lista de deseos desde la vista principal.
+
+>La decisión de incluir la Historia de Usuario 12 se basa en la necesidad de ofrecer a los usuarios una experiencia de navegación intuitiva y atractiva para acceder al contenido de manera sencilla. Una interfaz intuitiva , junto con la presentación del contenido en tarjetas, facilita la identificación y selección de títulos. Los criterios de aceptación aseguran que los usuarios puedan filtrar contenido por género y popularidad, acceder rápidamente a detalles, y utilizar una búsqueda eficiente para encontrar títulos específicos
+
+***
+
+## Relaciones entre requisitos
+![image](https://github.com/user-attachments/assets/a0022411-1620-4ed4-a3b1-27d435c15213)
+> la relación entre los requisitos en épicos y las historias de usuario está fundamentada en la creación de un entorno que prioriza la usabilidad, la seguridad y la flexibilidad, asegurando así que tanto usuarios como administradores puedan interactuar con la plataforma de manera efectiva y satisfactoria.
+
+>La estructura de épicos y sus respectivas historias.: El Épico 1: Gestión de Recursos se centra en las funcionalidades relacionadas con las cuentas de usuario, abarcando historias como UH 1 , UH 2, UH 3 , UH 4 y UH 5 . Estas historias son fundamentales para establecer un entorno seguro y accesible, garantizando la satisfacción del usuario y fomentando la lealtad, mientras que la capacidad del administrador para gestionar la información permite un control más eficaz.
+
+>El Épico 2: Gestión de Pagos incluye las historias UH 10 y UH 11 abordan las necesidades de los usuarios en términos de flexibilidad y control financiero. Esto contribuye a una experiencia positiva y genera confianza en la plataforma. Por otro lado, el Épico 3: Gestión de Contenidos agrupa las historias UH 6, UH 9, UH, UH 8 y UH 12 , garantizando que los usuarios tengan acceso a un catálogo atractivo y actualizado. En conjunto, estas relaciones forman un sistema cohesivo que mejora la experiencia general del usuario y asegura la eficacia en la gestión de la plataforma. .
+
+***
+## Calculo Esfuerzo del Equipo
+![image](https://github.com/user-attachments/assets/db24f841-97f5-4aad-a051-361df7e74c95)
+>El cálculo del esfuerzo del equipo se basa en un análisis detallado de mi disponibilidad de tiempo. Diariamente, inicio mis actividades a las 8:30 AM y concluyo a las 8:00 PM, lo que me brinda un total de 11.5 horas. De este tiempo, resto las horas dedicadas a otras materias y proyectos, así como 0.5 horas para actividades personales. También se deducen 4 horas destinadas a mis roles en las actividades de Scrum. Este análisis me permite determinar que tengo aproximadamente 3 horas diarias disponibles para el proyecto. Multiplicando este tiempo por 5, que es la duración de un sprint en mi proyecto, se obtiene un total de 15 horas de esfuerzo por sprint. Este enfoque garantiza un tiempo adecuado para realizar cada actividad y gestionar eficientemente mis responsabilidades académicas.
+
+
+
