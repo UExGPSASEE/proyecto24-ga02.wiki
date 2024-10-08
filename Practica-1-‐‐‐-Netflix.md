@@ -1,4 +1,13 @@
-## Proyecto Netflix 
+## Proyecto Netflix
+
+## ARCHIVOS DEL PROYECTO
+[Archivo_de_planificacion_por_sprint](https://drive.google.com/file/d/1iY3IcG115mxMta2qd7haNPLDU43rOgRe/view?usp=sharing)
+
+[Archivo_de_panificacion_por_epicas](https://drive.google.com/file/d/17jcsw_vIDOofGA4AM3mep1zkgnP8hZSO/view?usp=sharing)
+
+[PDF_DEL_PROYECTO](https://drive.google.com/file/d/1q6Vkm0X-pM7aLJp48CpfA34Y78vr_Gac/view?usp=sharing)
+***
+ 
  Empresa onix
 
 somos una empresa de desarrollo de software que crea soluciones innovadoras para el entretenimiento digital. Nuestra misión es ofrecer plataformas robustas y escalables para el streaming, con la visión de liderar el desarrollo de aplicaciones web centradas en la experiencia del usuario
