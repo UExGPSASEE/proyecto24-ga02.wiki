@@ -282,5 +282,105 @@ Criterios de Aceptación:
 ![image](https://github.com/user-attachments/assets/db24f841-97f5-4aad-a051-361df7e74c95)
 >El cálculo del esfuerzo del equipo se basa en un análisis detallado de mi disponibilidad de tiempo. Diariamente, inicio mis actividades a las 8:30 AM y concluyo a las 8:00 PM, lo que me brinda un total de 11.5 horas. De este tiempo, resto las horas dedicadas a otras materias y proyectos, así como 0.5 horas para actividades personales. También se deducen 4 horas destinadas a mis roles en las actividades de Scrum. Este análisis me permite determinar que tengo aproximadamente 3 horas diarias disponibles para el proyecto. Multiplicando este tiempo por 5, que es la duración de un sprint en mi proyecto, se obtiene un total de 15 horas de esfuerzo por sprint. Este enfoque garantiza un tiempo adecuado para realizar cada actividad y gestionar eficientemente mis responsabilidades académicas.
 
+***
+## Priorización y Estimación de Requerimientos
+![image](https://github.com/user-attachments/assets/7fb44d3a-a729-4964-a3d1-e21eed02dc1b)
+![image](https://github.com/user-attachments/assets/a6cda345-8c65-424f-90da-321b17124976)
+>La priorización de estos requisitos se realizó teniendo en cuenta varios factores clave:
+
+>1.Valor para el negocio: Las historias que permiten a los usuarios registrarse, gestionar sus cuentas y suscribirse son esenciales para el modelo de negocio. Por lo tanto, estas historias tienen la mayor prioridad, ya que aseguran que las funcionalidades básicas que permiten el acceso y la interacción con la plataforma estén disponibles desde el inicio. La implementación de estas características es crucial para atraer y retener usuarios, lo que impacta directamente en la viabilidad del negocio.
+
+>2.Dependencias técnicas: Se consideraron las interdependencias entre las historias. Por ejemplo, no se puede gestionar el contenido si no hay usuarios registrados o métodos de pago efectivos, lo que influyó en la ordenación de las tareas y  Así, se establece una secuencia lógica que optimiza el desarrollo y minimiza riesgos
+
+>3.Complejidad: Al utilizar la técnica de Planning Poker, se evaluó la complejidad de cada historia de usuario. Este enfoque colaborativo permite a todos los miembros del equipo aportar su perspectiva sobre el esfuerzo necesario para implementar cada historia. Las estimaciones van desde 2.5 horas para tareas más simples hasta 8 horas para aquellas que requieren más esfuerzo y desarrollo técnico. Esta metodología ayuda a equilibrar la carga de trabajo entre historias más simples y rápidas con otras más complejas, 
+
+>4.Valor para el usuario: Las funcionalidades que mejoran directamente la experiencia del usuario, como la personalización de perfiles y la búsqueda avanzada de contenido, fueron priorizadas después de que se atendieran los elementos críticos (usuarios, pagos). Esto garantiza que se cubran primero las necesidades básicas y se ofrezca una experiencia satisfactoria desde el inicio.
+
+***
+## Requisitos Fuera de alcance
+
+No ay ningún requisito fuera de alcance 
+
+>Esta decisión se fundamenta en que todas las historias de usuario y requisitos han sido seleccionados y priorizados meticulosamente para alinearse con los objetivos del proyecto, que abarcan un período de desarrollo de 4 semanas. Considerando mis horas de esfuerzo semanal de 15, se alcanzarían un total de 60 horas disponibles en esas 4 semanas . Las Horas Totales de los Requisitos se estiman en 57.5 horas, lo que refleja que ay suficientes horas esfuerzo necesario para implementar cada una de las historias de usuario, asegurando así un enfoque equilibrado en la asignación de recursos y tiempo durante el desarrollo.
+
+>También se consideró La inclusión de todas las funcionalidades necesarias para el registro, la gestión de cuentas, los métodos de pago y la visualización de contenido garantiza que se aborden todas las áreas críticas del proyecto, sin dejar ningún aspecto importante sin atender. Este enfoque integral favorece un desarrollo eficiente y eficaz, asegurando que cada requisito contribuya al éxito general del proyecto y proporcione una experiencia satisfactoria para los usuarios
+
+***
+## PRODUCT BACKLOG
+![image](https://github.com/user-attachments/assets/08d8d082-9d4a-4ebc-bcd1-05f311f3695d)
+![image](https://github.com/user-attachments/assets/f986b58b-2866-47d2-9aaf-979ff8a8bd28)
+![image](https://github.com/user-attachments/assets/21f002a3-d632-4886-8fcf-21eaf3074c0f)
+
+>Esta Product Backlog se fundamenta en todos los elementos mencionados anteriormente, incluyendo los requisitos, las horas estimadas y la priorización de las historias de usuario. Se ha diseñado con el objetivo de garantizar que todos los requisitos o historias de usuario se puedan implementar dentro de un solo Sprint, permitiendo un enfoque ágil y eficiente en el desarrollo del proyecto. Al seleccionar y priorizar las historias de usuario más importantes, se asegura que el equipo pueda concentrarse en las funcionalidades críticas que aportan mayor valor, optimizando así el tiempo y los recursos disponibles. Este enfoque permite una entrega continua de valor y una adaptación rápida a las necesidades cambiantes del proyecto
+
+***
+## Estimación del Proyecto
+![image](https://github.com/user-attachments/assets/4368116f-f3a3-481a-8571-7d6315650cff)
+El proyecto "Netflix" tiene una estimación de 30.833 días, lo que implica que si se inicia el 14 de octubre de 2024, finalizará el 25 de noviembre de 2024  . A lo largo de este período, el proyecto contempla un total de 215 horas de trabajo, distribuidas en diferentes tareas y funcionalidades clave que permitirán cumplir con los objetivos propuestos.
+
+Indiando que cada sprint duraria :
+
+SPR 1.Creacion de Usuario : duraria 36 horas o 5 dias  que abarcaria del 21/10/24 a 25/10/24
+
+SPR 2.Funcionalidad de Gestion de Usuario : duraria 38 horas o 5.333 dias  que abarcaria del 28/10/24 a 4/11/24
+
+SPR 3.Interpretacion de pagos : duraria 37 horas o 5.167 dias  que abarcaria del 4/11/24 a 25/10/24
+
+SPR 4.Creacion de Contenido: duraria 38 horas o 5.333 dias  que abarcaria del 11/10/24 a 18/11/24
+
+SPR 5.Experiencia de Usuario : duraria 36 horas o 5 dias  que abarcaria del 19/11/24 a  25/11/24.  
+
+“Se muestra en esta imagen “
+
+![image](https://github.com/user-attachments/assets/0249036a-94da-4925-be65-a8b419f88b41)
+
+En el archivo "planificación_por_sprint" que se ha subido en el apartado correspondiente, puede visualizarse la planificación detallada del proyecto utilizando el programa ProjectLibre
+
+>La estimación del proyecto se fundamenta en la premisa de que cada día se destinarán 3 horas de trabajo, lo que significa que cada semana se trabajarán 15 horas. Como se puede observar en la planificación, los sprints superan estas 15 horas semanales, alcanzando más de 30 horas. Esto se debe a la asignación de horas de trabajo para los distintos roles involucrados , que, aunque en este proyecto son asumidos por una sola persona, se han separado para reflejar el esfuerzo requerido por cada uno de ellos como se observa en la siguiente imagen 
+
+>![image](https://github.com/user-attachments/assets/e3c5ba60-d812-4e85-8453-d5d395ce69cf)
+
+>En la empresa, solo hay un empleado que asume todos los roles (Scrum Master, Product Owner, Desarrollador Senior y Desarrollador Junior). Sin embargo, al planificar las tareas en ProjectLibre, se han distribuido las horas entre estos roles como si fueran desempeñados por diferentes personas. Esto permite una visión clara del costo y el esfuerzo asociado a cada tarea. Por ejemplo, para la Historia de Usuario 1 (HU1), estimada en 8 horas de trabajo, se han asignado horas tanto al Desarrollador Junior como al Desarrollador Senior, duplicando el tiempo total. Aunque en la práctica es la misma persona quien ejecuta estas tareas, la planificación refleja los roles por separado para calcular correctamente el esfuerzo y costo.
+
+>La duración total del proyecto es de 30.833 días, lo cual es coherente con el trabajo de 3 horas diarias. Además, debido a la falta de empleados, las tareas no pueden iniciarse simultáneamente, ya que cada una depende de la finalización de la anterior. Esto refuerza la necesidad de una planificación cuidadosa, asegurando que el flujo de trabajo se mantenga continuo y eficiente. Igual  en el archivo de proyect libre lo puede ver .
+
+***
+
+## Definicion de Planificacion
+
+
+Se ha elaborado un  diagrama de gant a que representa la secuencia y duración de cada sprint, así como las interdependencias entre las tareas. Para una visualización detallada, se recomienda revisar el archivo "planificación_por_sprint" y "planificación_por_epicas” que ha sido subido en el apartado correspondiente, utilizando el programa ProjectLibre.
+
+3. Estimación de Recursos
+
+La planificación también considera el esfuerzo total estimado de 215 horas, distribuidas en las diversas actividades de desarrollo, asegurando que cada sprint cuenta con el tiempo necesario para cumplir con los objetivos establecidos.
+
+4. Revisión y Adaptación
+
+Al final de cada sprint, se llevará a cabo una revisión del trabajo realizado y se ajustarán los planes según sea necesario, asegurando así que el proyecto se mantenga alineado con los objetivos y expectativas del cliente.
+
+>Esta Product Backlog se fundamenta en todos los elementos mencionados anteriormente, incluyendo los requisitos, las horas estimadas y la priorización de las historias de usuario. Se ha diseñado con el objetivo de garantizar que todos los requisitos o historias de usuario se puedan implementar dentro de un solo Sprint, permitiendo un enfoque ágil y eficiente en el desarrollo del proyecto. Al seleccionar y priorizar las historias de usuario más importantes, se asegura que el equipo pueda concentrarse en las funcionalidades críticas que aportan mayor valor, optimizando así el tiempo y los recursos disponibles. Este enfoque permite una entrega continua de valor y una adaptación rápida a las necesidades cambiantes del proyecto
+
+***
+## Calculo del coste del Proyecto 
+
+![image](https://github.com/user-attachments/assets/352ea41d-d025-43e5-92c2-34151a87ef4d)
+
+![image](https://github.com/user-attachments/assets/6849f37b-576c-45e2-bcaa-2f411c015a4c)
+
+al momento de realizar el proyecto tendria un costo estimado de $10,285.00 euros como se ven las siguientes imágenes de proyect libre de los archivos  : 
+
+![image](https://github.com/user-attachments/assets/0e0196ac-c2b1-4828-812d-bbf33cc1204d)
+
+![image](https://github.com/user-attachments/assets/eea8f0b2-a31c-4c8f-a54b-2f458f0d8b05)
+
+>La definición del costo del proyecto se basó en un análisis exhaustivo de los salarios promedio para roles como Product Owner, Scrum Master, Desarrollador Senior y Desarrollador Junior en Estados Unidos por esta pagina https://www.talent.com/es/salary?job=project+manager#:~:text=¿Cuánto%20gana%20un%20Project%20Manager%20en%20Estados%20Unidos%3F&text=El%20salario%20project%20manager%20promedio,perciben%20hasta%20%24136%2C020%20al%20año., cuyos valores se convirtieron a euros para reflejar un nivel competitivo en el mercado español. Se asignaron tareas específicas a cada rol, considerando su capacidad y especialización, lo que permitió calcular el costo total del proyecto de manera precisa. Esta metodología, respaldada por datos obtenidos de una fuente confiable, asegura un presupuesto claro y realista, garantizando que el proyecto se mantenga dentro de los límites financieros establecidos y cumpla con los objetivos propuestos. Los detalles sobre la asignación de tareas y los costos se pueden verificar en los archivos de ProjectLibre proporcionados.
+
+***
+## Viabilidad del Proyecto 
+
+Afirmamos que el proyecto es viable, ya que puede llevarse a cabo dentro del tiempo estipulado y, aunque los costos son relativamente altos debido a los recursos requeridos, consideramos que sigue siendo factible. Tanto la fecha de entrega como las horas de esfuerzo del equipo están alineadas con los objetivos planteados, lo que respalda la viabilidad del proyecto y garantiza su éxito en la implementación.
+
+
 
 
