@@ -85,3 +85,28 @@ Estas herramientas no solo facilitan la planificación y el seguimiento de tarea
 | Jesús Santiago Velasco      | 11.5         | 3               | 0.5              | 4                 | 4                         |
 | **TOTAL/Día**              |               |                 |                  |                   | **4**                     |
 | **TOTAL /SPRINT (5 DÍAS)** |               |                 |                  |                   | **20**                    |
+
+****
+> ## Como ser realizo el calculo esfuerzo 
+
+>El cálculo del esfuerzo del equipo para este proyecto se basa en un análisis detallado y realista de mi disponibilidad de tiempo diario, considerando tanto mis responsabilidades académicas como personales. Aquí te detallo el proceso de cómo llegué a la estimación final de esfuerzo por sprint:
+
+> ### Horario Diario:
+
+>Mi jornada comienza a las 8:30 AM y termina a las 8:00 PM, lo que equivale a 11.5 horas diarias. Este es el tiempo total con el que cuento cada día para distribuir entre distintas actividades, tanto académicas como personales.
+
+> ###  Desglose de Actividades:
+
+>Otros proyectos y materias: De las 11.5 horas diarias, dedico 3 horas a otras materias y proyectos que forman parte de mi formación académica. Esto incluye clases, tareas, y otros compromisos fuera del proyecto principal.
+Tiempo personal: Reservo 0.5 horas diarias para actividades personales, como pausas, comidas, o cualquier otra necesidad personal que surja a lo largo del día. Esto es fundamental para mantener un equilibrio y evitar el agotamiento.
+Actividades Scrum: Aproximadamente 4 horas diarias están dedicadas a las actividades relacionadas con la metodología Scrum que implemento en mi proyecto. Estas actividades incluyen la planificación del sprint, revisiones, retrospectivas, así como la gestión de mi propio progreso en los roles de Product Owner, Scrum Master, y desarrollador. Aunque en mi caso particular, algunos de estos procesos están simplificados debido a ser el único integrante del equipo, el tiempo sigue siendo crucial para reflexionar y ajustar el trabajo de acuerdo con los objetivos del sprint.
+
+> ### Horas de Esfuerzo Disponible:
+
+>Después de restar el tiempo dedicado a otras actividades y compromisos, quedan 3 horas diarias disponibles exclusivamente para el desarrollo del proyecto. Este tiempo es utilizado para avanzar en las tareas asignadas en el sprint, enfocándome en la implementación técnica y cualquier otro trabajo necesario para cumplir los objetivos del sprint.
+
+> ### Esfuerzo por Sprint:
+
+>Dado que los sprints en mi proyecto tienen una duración de 5 días, multiplico las 3 horas diarias disponibles por 5 días, lo que me da un total de 15 horas de esfuerzo por sprint.
+
+
