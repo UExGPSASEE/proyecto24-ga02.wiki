@@ -4,7 +4,7 @@ somos una empresa de desarrollo de software que crea soluciones innovadoras para
 
 
 
-***
+
 
 ## 🏆 Misión:
 
