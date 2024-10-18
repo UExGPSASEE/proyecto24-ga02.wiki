@@ -75,6 +75,3 @@ Estas herramientas no solo facilitan la planificación y el seguimiento de tarea
 
 ***
 
-
->### Razón para implementar estos cambios en Scrum :
->La adaptación de Scrum es necesaria debido a la naturaleza de un equipo de trabajo con un solo integrante. Al fusionar roles y simplificar las reuniones, se busca maximizar la productividad y optimizar la gestión del tiempo, permitiendo que el integrante trabaje con mayor agilidad y eficiencia. Este enfoque garantiza una entrega continua de valor sin sacrificar la calidad del proyecto
