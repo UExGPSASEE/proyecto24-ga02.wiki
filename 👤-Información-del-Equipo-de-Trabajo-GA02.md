@@ -79,16 +79,9 @@ Estas herramientas no solo facilitan la planificación y el seguimiento de tarea
 
 # 🏪 Calculo Esfuerzo del Equipo : 
 
-| Rol                  | Responsabilidad                                                                                   |
-|----------------------|---------------------------------------------------------------------------------------------------|
-| **Product Owner**    | Define la visión del producto y prioriza el Product Backlog.                                    |
-| **Scrum Master**     | Facilita el proceso Scrum, remueve impedimentos y asegura la mejora continua.                   |
-| **Desarrollador Senior** | Toma decisiones técnicas y supervisa la calidad del código.                                   |
-| **Desarrollador Junior** | Implementa el código y se encarga de las pruebas y la documentación.                         |
-| **Reuniones Semanales** | Dos reuniones por semana para revisar avances y ajustar prioridades.                           |
-| **Planificación del Sprint** | Flexible, ajustándose a las capacidades y ritmo del desarrollador.                     |
-| **Feedback Externo** | Retroalimentación continua de usuarios, colegas o mentores para alinear el desarrollo con necesidades. |
-| **Herramientas Digitales** | Uso de Trello, Jira o GitHub para la gestión de tareas y seguimiento de progreso.        |
-
-
-
+| Miembro del Equipo          | Capacidad del equipo (Horas/día) | Otros proyectos (Horas/día) | Tiempo personal (Horas/día) | Actividades Scrum (Horas/día) | Horas-Esfuerzo Disponible/Día |
+|-----------------------------|----------------------------------|-----------------------------|-----------------------------|--------------------------------|-------------------------------|
+| Jesus Santiago Velasco  | 11.5                               | 3                        | 0.50                        | 4                           | 1                             |
+                           |
+| **TOTAL/Día**              | **11.5**                           | **3**                     | **0.50**                       | **4**                          | **4**                         |
+            
