@@ -77,7 +77,7 @@ Estas herramientas no solo facilitan la planificación y el seguimiento de tarea
 
 ***
 
-## Horas esfuerzo del equipo : 
+# 🏪 Horas esfuerzo del equipo : 
 
 
 
