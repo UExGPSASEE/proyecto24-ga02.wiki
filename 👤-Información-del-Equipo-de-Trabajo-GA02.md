@@ -75,7 +75,7 @@ Para organizar y gestionar el trabajo, se emplean diversas herramientas digitale
 Estas herramientas no solo facilitan la planificación y el seguimiento de tareas, sino que también proporcionan un registro detallado del progreso, lo que permite una mejor evaluación en la retrospectiva del sprint.
 
 
-***
+
 
 # 🏪 Calculo Esfuerzo del Equipo: 
 
