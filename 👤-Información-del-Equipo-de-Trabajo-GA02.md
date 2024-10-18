@@ -99,7 +99,7 @@ Estas herramientas no solo facilitan la planificación y el seguimiento de tarea
 
 >Otros proyectos y materias: De las 11.5 horas diarias, dedico 3 horas a otras materias y proyectos que forman parte de mi formación académica. Esto incluye clases, tareas, y otros compromisos fuera del proyecto principal.
 Tiempo personal: Reservo 0.5 horas diarias para actividades personales, como pausas, comidas, o cualquier otra necesidad personal que surja a lo largo del día. Esto es fundamental para mantener un equilibrio y evitar el agotamiento.
-Actividades Scrum: Aproximadamente 4 horas diarias están dedicadas a las actividades relacionadas con la metodología Scrum que implemento en mi proyecto. Estas actividades incluyen la planificación del sprint, revisiones, retrospectivas, así como la gestión de mi propio progreso en los roles de Product Owner, Scrum Master, y desarrollador. Aunque en mi caso particular, algunos de estos procesos están simplificados debido a ser el único integrante del equipo, el tiempo sigue siendo crucial para reflexionar y ajustar el trabajo de acuerdo con los objetivos del sprint.
+Actividades Scrum: Aproximadamente 4 horas diarias están dedicadas a las actividades relacionadas con la metodología Scrum que implemento en mi proyecto. Estas actividades incluyen la planificación del sprint, revisiones, retrospectivas, así como la gestión de mi propio progreso en los roles de Product Owner, Scrum Master . Aunque en mi caso particular, algunos de estos procesos están simplificados debido a ser el único integrante del equipo, el tiempo sigue siendo crucial para reflexionar y ajustar el trabajo de acuerdo con los objetivos del sprint.
 
 > ### Horas de Esfuerzo Disponible:
 
