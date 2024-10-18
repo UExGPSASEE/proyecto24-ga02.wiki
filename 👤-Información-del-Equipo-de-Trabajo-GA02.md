@@ -81,7 +81,7 @@ Estas herramientas no solo facilitan la planificación y el seguimiento de tarea
 
 | Miembro del Equipo          | Capacidad del equipo (Horas/día) | Otros proyectos (Horas/día) | Tiempo personal (Horas/día) | Actividades Scrum (Horas/día) | Horas-Esfuerzo Disponible/Día |
 |-----------------------------|----------------------------------|-----------------------------|-----------------------------|--------------------------------|-------------------------------|
-| Jesus Santiago Velasco  | 11.5                               | 3                        | 0.50                        | 4                           | 1                             |
-                           |
+| Jesus Santiago Velasco  | 11.5                               | 3                        | 0.50                        | 4                           | 5                             |
+|                           |
 | **TOTAL/Día**              | **11.5**                           | **3**                     | **0.50**                       | **4**                          | **4**                         |
             
