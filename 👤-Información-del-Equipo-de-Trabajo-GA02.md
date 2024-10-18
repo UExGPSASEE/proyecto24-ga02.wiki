@@ -37,4 +37,8 @@ Planificación del Sprint: La planificación se vuelve más flexible, ajustándo
 5. Uso de Herramientas Digitales: Para organizar y hacer seguimiento de tareas, se emplean herramientas digitales como Trello, Jira o GitHub, lo que permite una gestión efectiva del proyecto sin necesidad de reuniones formales. Estas herramientas facilitan el registro del progreso, la planificación de tareas y el control de versiones.
 
 
+***
 
+
+>### Razón para implementar estos cambios en Scrum :
+>La adaptación de Scrum es necesaria debido a la naturaleza de un equipo de trabajo con un solo integrante. Al fusionar roles y simplificar las reuniones, se busca maximizar la productividad y optimizar la gestión del tiempo, permitiendo que el integrante trabaje con mayor agilidad y eficiencia. Este enfoque garantiza una entrega continua de valor sin sacrificar la calidad del proyecto
