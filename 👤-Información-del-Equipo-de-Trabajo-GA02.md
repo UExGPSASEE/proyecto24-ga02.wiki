@@ -23,18 +23,54 @@ Jesús Santiago Velasco
 
 ##  📈 Scrum
 
-Dado que el equipo está compuesto por un solo integrante, se han realizado los siguientes ajustes en el modelo Scrum para optimizar el flujo de trabajo:
+Dado que el equipo está compuesto por un solo integrante, Jesús Santiago Velasco, se han implementado los siguientes ajustes en el modelo Scrum para optimizar el flujo de trabajo y maximizar la productividad. Aunque se mantiene la estructura básica de Scrum, se han adaptado los roles y reuniones para ajustarse a la naturaleza de un equipo unipersonal, manteniendo la agilidad y la mejora continua.
 
-1. Fusión de Roles: El mismo integrante asume las responsabilidades de Product Owner y Scrum Master, gestionando tanto la visión del producto como la coordinación del proceso Scrum. Además, se desempeña como desarrollador senior y junior, lo que permite un control total sobre la implementación técnica y la gestión del proyecto.
 
-2. Reuniones Diarias (Daily Scrum): Se eliminan las reuniones formales diarias. En su lugar, el integrante reflexiona de manera independiente sobre el progreso diario, revisando sus avances y ajustando prioridades según sea necesario.
+1. Fusión de Roles:
 
-3. Revisión del Sprint y Retrospectiva: Al final de cada sprint, se realiza un autoanálisis del progreso. Este proceso simplificado incluye una revisión de las funcionalidades completadas y un análisis de los desafíos enfrentados, ajustando el enfoque para los próximos sprints.
-Planificación del Sprint: La planificación se vuelve más flexible, ajustándose al ritmo y las capacidades del desarrollador. Los sprints se planifican de acuerdo con las tareas más prioritarias del backlog y se ajustan continuamente a medida que avanza el proyecto.
+En lugar de repartir responsabilidades entre varios integrantes, Jesús Santiago Velasco asume los siguientes roles clave:
 
-4. Búsqueda de Feedback Externo: Aunque no se cuenta con un equipo completo, se busca retroalimentación externa de manera informal y continua con usuarios, colegas o mentores, lo que ayuda a validar el desarrollo y hacer ajustes oportunos.
+* Product Owner: Define la visión del producto y establece las prioridades del Product Backlog.
+* Scrum Master: Facilita el proceso Scrum, asegura la eliminación de obstáculos y se encarga de la mejora continua.
+* Desarrollador Senior y Junior: Se ocupa de las decisiones técnicas y la implementación del código, abarcando desde la arquitectura hasta las tareas más detalladas.
 
-5. Uso de Herramientas Digitales: Para organizar y hacer seguimiento de tareas, se emplean herramientas digitales como Trello, Jira o GitHub, lo que permite una gestión efectiva del proyecto sin necesidad de reuniones formales. Estas herramientas facilitan el registro del progreso, la planificación de tareas y el control de versiones.
+Esta fusión permite un control total sobre el desarrollo, garantizando que la visión estratégica esté alineada con la ejecución técnica.
+
+
+2. Dos Reuniones u Semanales:
+
+En lugar de las reuniones diarias típicas en un equipo Scrum, se realizan dos reuniones por semana para mantener el enfoque en los avances y ajustar el plan de trabajo según sea necesario :
+
+* Primera reunión (inicio de la semana): Esta reunión se lleva a cabo al inicio de la semana para recibir feedback de un externo al equipo , enfocada en revisar el progreso hasta el momento y ajustar las prioridades del sprint. Se revisan los objetivos actuales y se planifica lo que se pretende lograr en los próximos días.
+
+* Segunda reunión (final de la semana): Hacia el final de la semana, se realiza una segunda reunión personal para evaluar los avances realizados, identificar obstáculos y ajustar tareas restantes. Esto sirve como un punto de control antes del fin del sprint.
+
+3. Revisión del Sprint y Retrospectiva:
+
+Al final de cada sprint, en lugar de una reunión con un equipo, realizo  un autoanálisis de su progreso. Este proceso incluye:
+
+* Revisión del Sprint: Se evalúan las funcionalidades completadas, comparando lo planificado con lo entregado. También se revisan los objetivos del producto y cómo se alinean con las metas.
+
+* Retrospectiva del Sprint: Se hace un análisis de los desafíos encontrados, con un enfoque en identificar mejoras en el proceso de trabajo. Aquí se ajustan las herramientas, técnicas o enfoques necesarios para mejorar el rendimiento en los próximos sprints.
+
+4. Planificación del Sprint:
+
+La planificación se mantiene como un evento clave, pero se adapta para ser más flexible. Se consideran las capacidades del desarrollador y las prioridades actuales del Product Backlog. Reviso el backlog y selecciona las tareas más relevantes, pero la planificación es lo suficientemente flexible para ajustarse si surgen nuevos desafíos o se requieren cambios urgentes durante el sprint.
+
+5. Feedback Externo y Validación Continua:
+
+Aunque no existe un equipo completo para compartir ideas y validar decisiones, se busca retroalimentación externa de manera informal.  recurro a usuarios, colegas o maestros para obtener comentarios sobre el progreso del proyecto, lo que ayuda a validar el desarrollo en curso y realizar ajustes en el producto de manera oportuna.
+
+Esta retroalimentación externa es continua, lo que permite realizar correcciones rápidas antes de que los problemas se magnifiquen.
+
+6. Uso de Herramientas Digitales:
+
+Para organizar y gestionar el trabajo, se emplean diversas herramientas digitales que permiten un control eficiente del proyecto sin necesidad de reuniones formales. Las herramientas usadas incluyen:
+
+* Jira: Para organizar y priorizar tareas, permitiendo hacer seguimiento del progreso del sprint.
+* GitHub: Para el control de versiones y la gestión del código.
+
+Estas herramientas no solo facilitan la planificación y el seguimiento de tareas, sino que también proporcionan un registro detallado del progreso, lo que permite una mejor evaluación en la retrospectiva del sprint.
 
 
 ***
