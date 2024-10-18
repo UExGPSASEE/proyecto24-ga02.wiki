@@ -22,3 +22,7 @@ En Ónix, nos esforzamos por ser líderes globales en el desarrollo de plataform
 Ubicación: Av. de la Universidad, universidad de Extremadura politécnica , Norte, 10003 Cáceres
 
 ***
+
+> # 💼 Decisión de la Creación de Esta Empresa
+
+>Ónix se creó con el objetivo de desarrollar plataformas de streaming basadas en soluciones en la nube, ofreciendo productos innovadores y escalables que optimizan la experiencia del usuario. Esta definición establece un marco claro para guiar las decisiones estratégicas y técnicas, alineando cada funcionalidad con la visión de liderar el entretenimiento digital y garantizar adaptabilidad y valor continuo.
