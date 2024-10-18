@@ -79,9 +79,9 @@ Estas herramientas no solo facilitan la planificación y el seguimiento de tarea
 
 # 🏪 Calculo Esfuerzo del Equipo : 
 
-| Miembro del Equipo          | Capacidad del equipo (Horas/día) | Otros proyectos (Horas/día) | Tiempo personal (Horas/día) | Actividades Scrum (Horas/día) | Horas-Esfuerzo Disponible/Día |
-|-----------------------------|----------------------------------|-----------------------------|-----------------------------|--------------------------------|-------------------------------|
-| Jesus Santiago Velasco  | 11.5                               | 3                        | 0.50                        | 4                           | 5                             |
-|                           |
-| **TOTAL/Día**              | **11.5**                           | **3**                     | **0.50**                       | **4**                          | **4**                         |
-            
+
+| Miembro del Equipo          | Horas por día | Otros proyectos | Tiempo Personal | Actividades Scrum | Horas-Esfuerzo Disponible |
+|-----------------------------|---------------|-----------------|------------------|-------------------|---------------------------|
+| Jesús Santiago Velasco      | 11.5         | 3               | 0.5              | 4                 | 4                         |
+| **TOTAL/Día**              |               |                 |                  |                   | **4**                     |
+| **TOTAL /SPRINT (5 DÍAS)** |               |                 |                  |                   | **20**                    |
