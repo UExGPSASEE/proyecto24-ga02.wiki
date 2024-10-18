@@ -14,10 +14,10 @@ Jesús Santiago Velasco
 1
 ### Estructura organizacional:
 
-Product Owner: Jesús Santiago Velasco
-Scrum Master: Jesús Santiago Velasco
-Desarrollador Senior: Jesús Santiago Velasco
-Desarrollador Junior: Jesús Santiago Velasco
+*  Product Owner: Jesús Santiago Velasco
+*  Scrum Master: Jesús Santiago Velasco
+*  Desarrollador Senior: Jesús Santiago Velasco
+*  Desarrollador Junior: Jesús Santiago Velasco
 
 # ⚙️ Metodología a Seguir
 
