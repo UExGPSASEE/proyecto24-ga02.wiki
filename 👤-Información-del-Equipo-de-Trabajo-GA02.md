@@ -5,6 +5,8 @@
 
 Somos un equipo conformado por un único miembro, apasionado por el desarrollo de software y comprometido con el éxito del proyecto.
 
+***
+
 ### Miembro del equipo:
 
 Jesús Santiago Velasco
