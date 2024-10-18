@@ -37,7 +37,7 @@ En lugar de repartir responsabilidades entre varios integrantes, Jesús Santiago
 Esta fusión permite un control total sobre el desarrollo, garantizando que la visión estratégica esté alineada con la ejecución técnica.
 
 
-2. Dos Reuniones u Semanales:
+2. Dos Reuniones  Semanales:
 
 En lugar de las reuniones diarias típicas en un equipo Scrum, se realizan dos reuniones por semana para mantener el enfoque en los avances y ajustar el plan de trabajo según sea necesario :
 
