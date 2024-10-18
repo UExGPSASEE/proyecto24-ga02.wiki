@@ -21,7 +21,7 @@ Jesús Santiago Velasco
 
 # ⚙️ Metodología a Seguir
 
-###  Scrum
+##  📈 Scrum
 
 Dado que el equipo está compuesto por un solo integrante, se han realizado los siguientes ajustes en el modelo Scrum para optimizar el flujo de trabajo:
 
