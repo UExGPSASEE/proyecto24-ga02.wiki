@@ -87,7 +87,7 @@ Estas herramientas no solo facilitan la planificación y el seguimiento de tarea
 | **TOTAL /SPRINT (5 DÍAS)** |               |                 |                  |                   | **20**                    |
 
 ****
-> ## Como ser realizo el calculo esfuerzo 
+> ## Justificación del Cálculo de Esfuerzo
 
 >El cálculo del esfuerzo del equipo para este proyecto se basa en un análisis detallado y realista de mi disponibilidad de tiempo diario, considerando tanto mis responsabilidades académicas como personales. Aquí te detallo el proceso de cómo llegué a la estimación final de esfuerzo por sprint:
 
