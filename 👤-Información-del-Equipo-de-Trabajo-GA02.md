@@ -21,7 +21,7 @@ Jesús Santiago Velasco
 
 # ⚙️ Metodología a Seguir
 
-##  📈 Scrum
+##  📈 Scrum Adaptado
 
 Dado que el equipo está compuesto por un solo integrante, Jesús Santiago Velasco, se han implementado los siguientes ajustes en el modelo Scrum para optimizar el flujo de trabajo y maximizar la productividad. Aunque se mantiene la estructura básica de Scrum, se han adaptado los roles y reuniones para ajustarse a la naturaleza de un equipo unipersonal, manteniendo la agilidad y la mejora continua.
 
