@@ -77,7 +77,7 @@ Estas herramientas no solo facilitan la planificación y el seguimiento de tarea
 
 ***
 
-# 🏪 Calculo Esfuerzo del Equipo : 
+# 🏪 Calculo Esfuerzo del Equipo: 
 
 
 | Miembro del Equipo          | Horas por día | Otros proyectos | Tiempo Personal | Actividades Scrum | Horas-Esfuerzo Disponible |
