@@ -2,7 +2,7 @@
 
 # 💡 Definición de la Idea/Producto a Desarrollar
 
-## Netflix
+##  Netflix
 
 ### Objetivo: 
 Proporcionar una experiencia de usuario optimizada, permitiendo el acceso a series, películas y documentales en cualquier dispositivo con conexión a internet.
