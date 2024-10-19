@@ -415,15 +415,15 @@ Descripción: Este sprint cubrirá todo lo relacionado con la carga, actualizaci
 Product Owner
 ![image](https://github.com/user-attachments/assets/b0b008c6-a5c3-4cd7-a815-92d293cfc037)
 
-
+***
 Scrum master
 ![image](https://github.com/user-attachments/assets/bbe7ca1a-743b-423c-a610-ba03413f2a6c)
 
-
+***
 Programador Senior
 ![image](https://github.com/user-attachments/assets/3d339b03-8f9c-4bee-8f05-a5362d60adb6)
-
+***
 Programador Junior
 ![image](https://github.com/user-attachments/assets/7b9ae930-ca97-46e3-b95b-153259af637a)
-
+***
 "Como se puede observar en las gráficas, las tareas están distribuidas de manera adecuada, evitando la sobrecarga de recursos, en este caso, los trabajadores."
