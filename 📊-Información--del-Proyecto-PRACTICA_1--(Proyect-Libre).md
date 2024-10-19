@@ -344,7 +344,7 @@ Cada historia fue evaluada individualmente y se acordó el esfuerzo en horas. Hi
 
 ***
 
-# Requisitos Fuera de alcance
+# ⚖️ Requisitos Fuera de alcance
 
 No ay ningún requisito fuera de alcance
 
