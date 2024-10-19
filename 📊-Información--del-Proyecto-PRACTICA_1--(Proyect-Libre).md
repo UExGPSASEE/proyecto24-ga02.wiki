@@ -385,22 +385,22 @@ Número máximo de horas por sprint: 21 horas
 
 Distribución por sprints:
 
-SPR 1: Creación de Usuario
-Duración: 20 horas
-Requisitos cubiertos: 3
-Descripción: En este primer sprint, el equipo se centrará en la implementación de la creación de cuentas para usuarios nuevos y el inicio de sesión.
+1. SPR 1: Creación de Usuario
+ Duración: 20 horas
+ Requisitos cubiertos: 3
+ Descripción: En este primer sprint, el equipo se centrará en la implementación de la creación de cuentas para usuarios nuevos y el inicio de sesión.
 
-SPR 2: Funcionalidad de Gestión de Usuario
+2. SPR 2: Funcionalidad de Gestión de Usuario
 Duración: 14.5 horas
 Requisitos cubiertos: 3
 Descripción: En este sprint se abordará la gestión de perfiles de usuario, así como la capacidad de eliminar cuentas y visualizar la lista de usuarios desde el panel de administración.
 
-SPR 3: Interpretación de Pagos
+3. SPR 3: Interpretación de Pagos
 Duración: 15 horas
 Requisitos cubiertos: 3
 Descripción: Este sprint estará centrado en las funcionalidades de pago, donde los usuarios podrán seleccionar métodos de pago, gestionar suscripciones, y cancelarlas o pausarlas según sus necesidades.
 
-SPR 4: Creación de Contenido
+4. SPR 4: Creación de Contenido
 Duración: 20 horas
 Requisitos cubiertos: 3
 Descripción: Este sprint cubrirá todo lo relacionado con la carga, actualización y visualización de contenidos multimedia, con filtros avanzados por género, tipo, y palabras clave.
