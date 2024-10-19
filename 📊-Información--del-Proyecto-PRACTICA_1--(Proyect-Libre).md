@@ -429,3 +429,19 @@ Programador Junior
 ![image](https://github.com/user-attachments/assets/7b9ae930-ca97-46e3-b95b-153259af637a)
 ***
 "Como se puede observar en las gráficas, las tareas están distribuidas de manera adecuada, evitando la sobrecarga de recursos, en este caso, los trabajadores."
+
+## Calculo del coste del Proyecto 
+
+![image](https://github.com/user-attachments/assets/352ea41d-d025-43e5-92c2-34151a87ef4d)
+
+![image](https://github.com/user-attachments/assets/6849f37b-576c-45e2-bcaa-2f411c015a4c)
+
+al momento de realizar el proyecto tendria un costo estimado de $10,285.00 euros como se ven las siguientes imágenes de proyect libre de los archivos  : 
+
+![image](https://github.com/user-attachments/assets/0e0196ac-c2b1-4828-812d-bbf33cc1204d)
+
+![image](https://github.com/user-attachments/assets/eea8f0b2-a31c-4c8f-a54b-2f458f0d8b05)
+
+>La definición del costo del proyecto se basó en un análisis exhaustivo de los salarios promedio para roles como Product Owner, Scrum Master, Desarrollador Senior y Desarrollador Junior en Estados Unidos por esta pagina https://www.talent.com/es/salary?job=project+manager#:~:text=¿Cuánto%20gana%20un%20Project%20Manager%20en%20Estados%20Unidos%3F&text=El%20salario%20project%20manager%20promedio,perciben%20hasta%20%24136%2C020%20al%20año., cuyos valores se convirtieron a euros para reflejar un nivel competitivo en el mercado español. Se asignaron tareas específicas a cada rol, considerando su capacidad y especialización, lo que permitió calcular el costo total del proyecto de manera precisa. Esta metodología, respaldada por datos obtenidos de una fuente confiable, asegura un presupuesto claro y realista, garantizando que el proyecto se mantenga dentro de los límites financieros establecidos y cumpla con los objetivos propuestos. Los detalles sobre la asignación de tareas y los costos se pueden verificar en los archivos de ProjectLibre proporcionados.
+
+***
