@@ -351,4 +351,7 @@ No ay ningún requisito fuera de alcance
 Esta decisión se fundamenta en que todas las historias de usuario y requisitos han sido seleccionados y priorizados meticulosamente para alinearse con los objetivos del proyecto, que abarcan un período de desarrollo de 4 semanas. Considerando las  horas de esfuerzo semanal del equipo que son 20 , se alcanzarían un total de 60 horas disponibles en esas 4 semanas . Las Horas Totales de los Requisitos se estiman en 57.5 horas, lo que refleja que ay suficientes horas esfuerzo necesario para implementar cada una de las historias de usuario, asegurando así un enfoque equilibrado en la asignación de recursos y tiempo durante el desarrollo.
 También se consideró La inclusión de todas las funcionalidades necesarias para el registro, la gestión de cuentas, los métodos de pago y la visualización de contenido garantiza que se aborden todas las áreas críticas del proyecto, sin dejar ningún aspecto importante sin atender. Este enfoque integral favorece un desarrollo eficiente y eficaz, asegurando que cada requisito contribuya al éxito general del proyecto y proporcione una experiencia satisfactoria para los usuarios
 
+***
+
+# 📈 Viabilidad del Proyecto
 
