@@ -277,4 +277,28 @@ La estructura de épicos y sus respectivas historias.: El Épico 1: Gestión de 
 
 El Épico 2: Gestión de Pagos incluye las historias UH 10 y UH 11 abordan las necesidades de los usuarios en términos de flexibilidad y control financiero. Esto contribuye a una experiencia positiva y genera confianza en la plataforma. Por otro lado, el Épico 3: Gestión de Contenidos agrupa las historias UH 6, UH 9, UH, UH 8 y UH 12 , garantizando que los usuarios tengan acceso a un catálogo atractivo y actualizado. En conjunto, estas relaciones forman un sistema cohesivo que mejora la experiencia general del usuario y asegura la eficacia en la gestión de la plataforma.
 
+***
+
+# ⏳ Priorización y Estimación de Requerimientos
+
+| Épico               | Área                | ID    | Historia de Usuario                                                                                                 | Estimado (horas-esfuerzo) | Prioridad | Escala de estimación (Planning Poker) |
+|---------------------|---------------------|-------|---------------------------------------------------------------------------------------------------------------------|----------------------------|-----------|---------------------------------------|
+| **EP 1**            | GESTIÓN DE USUARIOS | UH 1  | Como usuario nuevo, me gustaría poder crear una cuenta utilizando mi correo electrónico o redes sociales, para acceder al contenido. | 8                          | 1         | 8                                     |
+|                     |                     | UH 2  | Como usuario registrado, me gustaría poder iniciar sesión fácilmente para acceder al contenido.                      | 3                          | 2         | 5                                     |
+|                     |                     | UH 4  | Como administrador de la aplicación, me gustaría poder obtener una lista de todos los usuarios registrados en el sistema, para gestionar la información. | 5                          | 3         | 5                                     |
+|                     |                     | UH 5  | Como usuario, me gustaría poder cambiar entre diferentes perfiles fácilmente, para tener una experiencia personalizada según el perfil seleccionado. | 7                          | 4         | 13                                    |
+|                     |                     | UH 3  | Como usuario registrado, me gustaría poder eliminar mi cuenta del sistema, para asegurarme de que mis datos personales ya no estén almacenados. | 2.5                        | 5         | 3                                     |
+| **EP 2**            | GESTIÓN DE PAGOS    | UH 10 | Como usuario, me gustaría poder seleccionar entre diferentes métodos de pago al suscribirme, para elegir la opción que mejor me convenga. | 4                          | 6         | 3                                     |
+|                     |                     | UH 11 | Como usuario suscrito, me gustaría poder cancelar o pausar mi suscripción en cualquier momento, para tener control total sobre mis pagos y mi cuenta. | 5                          | 7         | 5                                     |
+| **EP 3**            | GESTIÓN DE CONTENIDOS | UH 6  | Como administrador de la aplicación, me gustaría poder añadir un nuevo contenido multimedia, para que esté disponible para los usuarios en la plataforma. | 5                          | 8         | 5                                     |
+|                     |                     | UH 9  | Como administrador de la aplicación, me gustaría poder actualizar la información de un contenido existente, para asegurar que los datos sean precisos. | 2                          | 9         | 2                                     |
+|                     |                     | UH 7  | Como usuario registrado, me gustaría poder ver una lista de todos los tipos de contenidos multimedia disponibles, para elegir lo que quiero consumir. | 5                          | 10        | 5                                     |
+|                     |                     | UH 8  | Como usuario registrado, me gustaría poder ver el contenido específico por su género o tipo o palabras clave con su título, para ver el producto. | 5                          | 11        | 3                                     |
+|                     |                     | UH 12 | Como usuario, me gustaría poder visualizar el contenido de forma sencilla y fácil de comprender, para navegar y seleccionar lo que deseo ver sin complicaciones. | 6                          | 12        | 5                                     |
+| **Total**           | **Horas esfuerzo**  |       |                                                                                                                     | **57.5**                   |           |                                       |
+
+
+
+
+
 
