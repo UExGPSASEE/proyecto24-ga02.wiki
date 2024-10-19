@@ -247,5 +247,34 @@ Criterios de Aceptación:
 
 ***
 
-# Relaciones entre requisitos
+# 🤝 Relaciones entre requisitos
+
+> # Faltan diagrama  con las relaciones entre requisitos
+
+la relación entre los requisitos en épicos y las historias de usuario está fundamentada en la creación de un entorno que prioriza la usabilidad, la seguridad y la flexibilidad, asegurando así que tanto usuarios como administradores puedan interactuar con la plataforma de manera efectiva y satisfactoria.
+
+
+| Épico              | Área                 | ID    | Historia de Usuario                                                                                                 |
+|--------------------|----------------------|-------|---------------------------------------------------------------------------------------------------------------------|
+| **EP 1**            | GESTIÓN DE RECURSOS   | UH 1  | Como usuario nuevo, me gustaría poder crear una cuenta utilizando mi correo electrónico o redes sociales, para acceder al contenido. |
+|                    |                      | UH 2  | Como usuario registrado, me gustaría poder iniciar sesión fácilmente para acceder al contenido.                      |
+|                    |                      | UH 4  | Como administrador de la aplicación, me gustaría poder obtener una lista de todos los usuarios registrados en el sistema, para gestionar la información. |
+|                    |                      | UH 5  | Como usuario, me gustaría poder cambiar entre diferentes perfiles fácilmente, para tener una experiencia personalizada según el perfil seleccionado. |
+|                    |                      | UH 3  | Como usuario registrado, me gustaría poder eliminar mi cuenta del sistema, para asegurarme de que mis datos personales ya no estén almacenados. |
+| **EP 2**            | GESTIÓN DE PAGOS      | UH 10 | Como usuario, me gustaría poder seleccionar entre diferentes métodos de pago al suscribirme, para elegir la opción que mejor me convenga. |
+|                    |                      | UH 11 | Como usuario suscrito, me gustaría poder cancelar o pausar mi suscripción en cualquier momento, para tener control total sobre mis pagos y mi cuenta. |
+| **EP 3**            | GESTIÓN DE CONTENIDOS | UH 6  | Como administrador de la aplicación, me gustaría poder añadir un nuevo contenido multimedia, para que esté disponible para los usuarios en la plataforma. |
+|                    |                      | UH 9  | Como administrador de la aplicación, me gustaría poder actualizar la información de un contenido existente, para asegurar que los datos sean precisos. |
+|                    |                      | UH 7  | Como usuario registrado, me gustaría poder ver una lista de todos los tipos de contenidos multimedia disponibles, para elegir lo que quiero consumir. |
+|                    |                      | UH 8  | Como usuario registrado, me gustaría poder ver el contenido específico por su género o tipo o palabras clave con su título, para ver el producto. |
+|                    |                      | UH 12 | Como usuario, me gustaría poder visualizar el contenido de forma sencilla y fácil de comprender, para navegar y seleccionar lo que deseo ver sin complicaciones. |
+
+
+
+
+
+La estructura de épicos y sus respectivas historias.: El Épico 1: Gestión de Recursos se centra en las funcionalidades relacionadas con las cuentas de usuario, abarcando historias como UH 1 , UH 2, UH 3 , UH 4 y UH 5 . Estas historias son fundamentales para establecer un entorno seguro y accesible, garantizando la satisfacción del usuario y fomentando la lealtad, mientras que la capacidad del administrador para gestionar la información permite un control más eficaz.
+
+El Épico 2: Gestión de Pagos incluye las historias UH 10 y UH 11 abordan las necesidades de los usuarios en términos de flexibilidad y control financiero. Esto contribuye a una experiencia positiva y genera confianza en la plataforma. Por otro lado, el Épico 3: Gestión de Contenidos agrupa las historias UH 6, UH 9, UH, UH 8 y UH 12 , garantizando que los usuarios tengan acceso a un catálogo atractivo y actualizado. En conjunto, estas relaciones forman un sistema cohesivo que mejora la experiencia general del usuario y asegura la eficacia en la gestión de la plataforma.
+
 
