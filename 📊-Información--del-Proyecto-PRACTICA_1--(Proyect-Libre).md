@@ -300,27 +300,45 @@ El Épico 2: Gestión de Pagos incluye las historias UH 10 y UH 11 abordan las n
 
 >## Justificación de la estimación de los requisitos
 
->Para justificar la estimación de los requisitos, a continuación detallo más claramente los criterios utilizados para priorizar y estimar el esfuerzo de cada historia de usuario, relacionando el valor para el negocio, las dependencias técnicas, la complejidad técnica y el valor para el usuario.
+Para justificar la estimación de los requisitos, desglosamos más claramente los criterios utilizados para priorizar y estimar el esfuerzo de cada historia de usuario, relacionando valor para el negocio, dependencias técnicas, complejidad técnica y valor para el usuario. Cada uno de estos factores fue clave para definir tanto la prioridad como la cantidad de horas estimadas.
 
->1. Valor para el negocio
->El objetivo principal de la plataforma es atraer usuarios y generar ingresos a través de suscripciones. Por tanto, las historias que permiten a los usuarios registrarse, gestionar sus cuentas y realizar pagos son fundamentales. Estas funcionalidades habilitan el flujo de trabajo básico de la plataforma y son críticas para su éxito comercial.
+>### 1. Valor para el negocio
+>El objetivo principal de la plataforma es captar usuarios y generar ingresos a través de suscripciones. Por lo tanto, las funcionalidades relacionadas con el registro de usuarios, la gestión de cuentas y la realización de pagos son esenciales. Estas funcionalidades forman la base del flujo de trabajo de la plataforma, siendo imprescindibles para su éxito comercial. Sin estos elementos fundamentales, el modelo de negocio no podría sostenerse, ya que no habría usuarios ni ingresos.
 
->Ejemplo: La historia UH 1 (crear cuenta) tiene una prioridad alta porque es una puerta de entrada esencial para que los usuarios interactúen con el sistema. Sin esta funcionalidad, no hay usuarios registrados, lo que imposibilita cualquier interacción futura, como el consumo de contenido o la suscripción.
+> * Ejemplo: UH 1 (Crear cuenta). La historia de usuario que permite a los usuarios crear una cuenta es una puerta de entrada esencial. Sin esta funcionalidad, los usuarios no podrían interactuar con la plataforma, lo que hace imposible que puedan consumir contenidos o suscribirse a los servicios. Debido a su importancia estratégica, tiene alta prioridad y una estimación de 8 horas debido a la complejidad de las integraciones con redes sociales y validaciones.
 
->2. Dependencias técnicas
->La planificación y estimación consideró la necesidad de cumplir ciertos requisitos antes de poder avanzar con otros. Hay interdependencias claras entre las historias de usuario, lo que afecta su priorización.
+Otras funcionalidades, como el método de pago (UH 10), también son críticas para asegurar que los usuarios puedan pagar y activar sus suscripciones, lo cual es clave para asegurar ingresos.
 
->Ejemplo: Antes de poder gestionar contenidos (EP 3), es necesario tener usuarios registrados y sistemas de pago operativos (EP 1 y EP 2). Esta dependencia técnica implica que las historias relacionadas con los usuarios (EP 1) deben ser priorizadas antes de las historias relacionadas con los contenidos (EP 3).
+> * Ejemplo: UH 10 (Selección de método de pago). Aunque la complejidad técnica de esta historia es menor que la creación de cuentas, es esencial para generar ingresos. Se estimaron 4 horas por la necesidad de integrarse con sistemas de pago de terceros.
 
->3. Complejidad técnica (Planning Poker)
-Utilizando Planning Poker, evaluamos la complejidad y el esfuerzo técnico necesario para desarrollar cada historia de usuario. Se consultaron todos los miembros del equipo (en un entorno colaborativo) para acordar el esfuerzo en horas, balanceando la carga entre tareas más simples y más complejas. Cada historia fue analizada individualmente considerando el número de integraciones, la lógica interna y las pruebas necesarias.
 
->Ejemplo: La historia UH 5 (cambio de perfil) recibió una estimación de 7 horas debido a la necesidad de múltiples perfiles, lo que implica manejar configuraciones personalizadas, autenticación y cambiar entre estados de usuario. Comparativamente, la historia UH 3 (eliminar cuenta) se estimó en 2.5 horas porque su complejidad es menor y sólo involucra la eliminación de datos y notificaciones.
+>### 2. Dependencias técnicas
 
->4. Valor para el usuario
->Aunque algunas funcionalid
-ades técnicas son críticas, también se priorizaron aquellas que mejoran directamente la experiencia del usuario, como la personalización de perfiles y la búsqueda avanzada de contenidos. Estas características ayudan a mantener a los usuarios comprometidos con la plataforma, incrementando la satisfacción y la retención a largo plazo.
+>Se consideraron cuidadosamente las interdependencias entre las historias de usuario. Algunas funcionalidades no pueden implementarse antes de que otras estén completadas. Esto influye en la secuencia de desarrollo, ya que las dependencias técnicas dictan qué historias deben completarse primero.
 
->Ejemplo: La historia UH 8 (búsqueda avanzada) recibió una prioridad baja en comparación con el registro de usuarios, pero se estima en 5 horas porque requiere implementar filtros por categorías, palabras clave y género, lo cual mejora significativamente la experiencia de navegación.
+> * Ejemplo: EP 3 (Gestión de contenido). Antes de que los administradores puedan gestionar el contenido multimedia en la plataforma, se requiere que los usuarios estén registrados y se hayan implementado los métodos de pago (EP 1 y EP 2). Si no hay usuarios en el sistema ni formas de pago, la gestión del contenido no tiene sentido. Esta dependencia técnica significa que las historias relacionadas con usuarios y pagos deben completarse primero.
+
+>Por esta razón, la historia UH 6 (Añadir contenido multimedia) se priorizó después de la implementación de los módulos de usuarios y pagos, con una estimación de 5 horas debido a las integraciones necesarias con las bases de datos de contenido.
+
+>### 3. Complejidad técnica (Planning Poker)
+
+>Se empleó la técnica de Planning Poker para evaluar la complejidad y el esfuerzo necesario para implementar cada historia de usuario. Este proceso colaborativo involucró a todos los miembros del equipo, quienes aportaron sus perspectivas sobre las tareas y la lógica subyacente de cada funcionalidad. Se consideraron varios factores:
+
+>Número de integraciones necesarias con APIs o bases de datos.
+Lógica interna de la aplicación.
+Pruebas necesarias para asegurar la funcionalidad y estabilidad.
+Cada historia fue evaluada individualmente y se acordó el esfuerzo en horas. Historias más simples recibieron estimaciones de 2.5 a 3 horas, mientras que las más complejas, como aquellas que implican múltiples integraciones o lógica de negocio intrincada, fueron estimadas entre 7 y 8 horas.
+
+> * Ejemplo: UH 5 (Cambio de perfil). Esta historia requiere implementar la funcionalidad de gestionar múltiples perfiles por cuenta, lo que implica configuraciones personalizadas, autentificación y manejo de estados de usuario. Dada la complejidad de manejar varios perfiles en una misma cuenta, la historia se estimó en 7 horas.
+
+>Por otro lado, historias más simples, como UH 3 (Eliminar cuenta), solo implican la eliminación de datos y notificaciones, lo que llevó a una estimación de 2.5 horas.
+
+>### 4. Valor para el usuario
+
+>Se dio prioridad a las funcionalidades que mejoran directamente la experiencia del usuario, una vez que se cubrieron los elementos críticos (usuarios y pagos). Esto incluye características como la personalización de perfiles, la búsqueda avanzada de contenido, y la visualización optimizada de los mismos. Estas funcionalidades son clave para mejorar la satisfacción y retención de usuarios a largo plazo.
+
+> * Ejemplo: UH 8 (Búsqueda avanzada). Esta historia fue priorizada después del registro y pago de usuarios, ya que se considera una mejora que facilita la navegación y selección de contenido por parte del usuario. Dado que incluye filtros avanzados como género, palabras clave y categorías, se estimó en 5 horas.
+
+> Asimismo, la personalización de perfiles (UH 5) es una funcionalidad importante para mejorar la experiencia de los usuarios, ya que les permite adaptar la plataforma a sus preferencias personales. Sin embargo, fue priorizada después de las funcionalidades básicas y críticas.
 
 ***
