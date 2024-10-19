@@ -22,7 +22,7 @@ Para destacar en un mercado competitivo, Netflix se enfoca en mejorar la experie
 
 ***
 
-## Historias de Usuario:
+### Historias de Usuario:
 
 
 Historia de Usuario 1: Crear una cuenta
@@ -247,9 +247,9 @@ Criterios de Aceptación:
 
 ***
 
-# 🤝 Relaciones entre requisitos
+## 🤝 Relaciones entre requisitos
 
-> # Faltan diagrama  con las relaciones entre requisitos
+> ### Faltan diagrama  con las relaciones entre requisitos
 
 la relación entre los requisitos en épicos y las historias de usuario está fundamentada en la creación de un entorno que prioriza la usabilidad, la seguridad y la flexibilidad, asegurando así que tanto usuarios como administradores puedan interactuar con la plataforma de manera efectiva y satisfactoria.
 
@@ -279,7 +279,7 @@ El Épico 2: Gestión de Pagos incluye las historias UH 10 y UH 11 abordan las n
 
 ***
 
-# ⏳ Priorización y Estimación de Requerimientos
+## ⏳ Priorización y Estimación de Requerimientos
 
 | **Épico**           | **Área**             | **ID**  | **Historia de Usuario**                                                                                                | **Estimado (horas-esfuerzo)** | **Prioridad** | **Escala de estimación (Planning Poker)** | **Justificación de la estimación**                                                                                                                                         |
 |---------------------|---------------------|--------|------------------------------------------------------------------------------------------------------------------------|-------------------------------|---------------|--------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -344,7 +344,7 @@ Cada historia fue evaluada individualmente y se acordó el esfuerzo en horas. Hi
 
 ***
 
-# ⚖️ Requisitos Fuera de alcance
+## ⚖️ Requisitos Fuera de alcance
 
 No ay ningún requisito fuera de alcance
 
