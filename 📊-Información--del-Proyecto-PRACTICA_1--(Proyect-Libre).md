@@ -357,4 +357,57 @@ También se consideró La inclusión de todas las funcionalidades necesarias par
 
 ## 📈 Viabilidad 
 
+El proyecto "Netflix" tiene una duración estimada 4 semanas. Durante este período, se tiene contemplado un total de 78.5 horas de esfuerzo, distribuidas entre las actividades de desarrollo y las actividades relacionadas con Scrum.
+
+Distribución del tiempo:
+
+* Horas de esfuerzo de desarrollo: 57.5 horas dedicadas específicamente al desarrollo técnico y la implementación de requisitos del proyecto, a cargo de los desarrolladores junior y senior.
+
+* Horas de actividades de Scrum: 21 horas asignadas a las actividades de gestión del proceso Scrum, que incluyen reuniones como Sprint Planning, Sprint Review, y Retrospectivas.
+
+El cumplimiento de estos 30 días permitirá lograr los objetivos propuestos dentro del tiempo y esfuerzo previstos.
+
+
+
+### Planificación de los Sprint
+
+El proyecto "Netflix" tiene una planificación detallada que incluye tanto el esfuerzo de desarrollo como las actividades relacionadas con el proceso Scrum. Además de las horas de desarrollo, se asignarán 10 horas al proyecto grooming, que se llevará a cabo antes del inicio de los sprints, para asegurar que las historias de usuario estén bien definidas y preparadas para el desarrollo.
+
+Distribución por sprints con Project Grooming:
+Duración de proyecto grooming: 10 horas
+Esta fase inicial de grooming se enfocará en la revisión y refinamiento de las historias de usuario, así como la priorización de tareas. Al completarse, el equipo estará preparado para comenzar los sprints de manera eficiente, con todas las tareas alineadas con los objetivos del proyecto.
+
+Número de sprints: 4
+
+Duración de cada sprint: 1 semana
+
+Número máximo de horas por sprint: 21 horas
+
+Distribución por sprints:
+
+SPR 1: Creación de Usuario
+Duración: 20 horas
+Requisitos cubiertos: 3
+Descripción: En este primer sprint, el equipo se centrará en la implementación de la creación de cuentas para usuarios nuevos y el inicio de sesión.
+
+SPR 2: Funcionalidad de Gestión de Usuario
+Duración: 14.5 horas
+Requisitos cubiertos: 3
+Descripción: En este sprint se abordará la gestión de perfiles de usuario, así como la capacidad de eliminar cuentas y visualizar la lista de usuarios desde el panel de administración.
+
+SPR 3: Interpretación de Pagos
+Duración: 15 horas
+Requisitos cubiertos: 3
+Descripción: Este sprint estará centrado en las funcionalidades de pago, donde los usuarios podrán seleccionar métodos de pago, gestionar suscripciones, y cancelarlas o pausarlas según sus necesidades.
+
+SPR 4: Creación de Contenido
+Duración: 20 horas
+Requisitos cubiertos: 3
+Descripción: Este sprint cubrirá todo lo relacionado con la carga, actualización y visualización de contenidos multimedia, con filtros avanzados por género, tipo, y palabras clave.
+
+**IMAGEN DE LA PLANIFICACION DE LOS SPRINTS**  
+![image](https://github.com/user-attachments/assets/1b118fa3-edb7-4bef-be51-e7242cbd1fd1)
+
+
+
 
