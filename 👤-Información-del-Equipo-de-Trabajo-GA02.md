@@ -83,7 +83,7 @@ Estas herramientas no solo facilitan la planificación y el seguimiento de tarea
 | Miembro del Equipo          | Horas por día | Otros proyectos | Tiempo Personal | Actividades Scrum | Horas-Esfuerzo Disponible |
 |-----------------------------|---------------|-----------------|------------------|-------------------|---------------------------|
 | Jesús Santiago Velasco      | 8             | 2.5               |    0.5          | 1                 | 4                         |
-| **TOTAL/Día**              |               |                 |                  |                   | **4**                     |
+| **TOTAL/Día**              |               |                 |                  |    **1**               | **4**                     |
 | **TOTAL /SPRINT (5 DÍAS)** |               |                 |                  |       **5**           | **20**                    |
 
 El cálculo del esfuerzo del equipo se centra en los roles de desarrollador junior y desarrollador senior, quienes son responsables del desarrollo técnico del proyecto y de la implementación de los requisitos. Por otro lado, las horas asignadas a las actividades de Scrum, realizadas por el Product Owner y el Scrum Master, se enfocan principalmente en la gestión y facilitación del proceso Scrum. Esto incluye actividades como reuniones de grooming, planificación, revisión y retrospectivas, en lugar del desarrollo directo del proyecto..
