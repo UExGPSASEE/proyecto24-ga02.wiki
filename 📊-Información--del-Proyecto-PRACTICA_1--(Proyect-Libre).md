@@ -11,7 +11,7 @@ Proporcionar una experiencia de usuario optimizada, permitiendo el acceso a seri
 
 Personas de entre 18 y 68 años interesadas en contenido multimedia.
 
-## Motivación de La Idea : 
+## Motivación de La Idea: 
 
 La creación de una plataforma de streaming como Netflix responde a la creciente demanda de acceso inmediato y flexible a contenido audiovisual en la era digital. Los usuarios valoran la conveniencia del streaming por encima de los métodos tradicionales, lo que impulsa el desarrollo de una solución que ofrezca una extensa selección de películas, series y documentales, accesibles en cualquier momento y lugar. Netflix busca satisfacer estas necesidades ofreciendo una experiencia de entretenimiento accesible, moderna y ajustada a los hábitos de consumo de un público amplio.
 
