@@ -413,10 +413,12 @@ Descripción: Este sprint cubrirá todo lo relacionado con la carga, actualizaci
 
 
 Product Owner
+
 ![image](https://github.com/user-attachments/assets/b0b008c6-a5c3-4cd7-a815-92d293cfc037)
 
 ***
 Scrum master
+
 ![image](https://github.com/user-attachments/assets/bbe7ca1a-743b-423c-a610-ba03413f2a6c)
 
 ***
