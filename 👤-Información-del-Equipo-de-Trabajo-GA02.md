@@ -82,9 +82,11 @@ Estas herramientas no solo facilitan la planificación y el seguimiento de tarea
 
 | Miembro del Equipo          | Horas por día | Otros proyectos | Tiempo Personal | Actividades Scrum | Horas-Esfuerzo Disponible |
 |-----------------------------|---------------|-----------------|------------------|-------------------|---------------------------|
-| Jesús Santiago Velasco      | 11.5         | 3               | 0.5              | 4                 | 4                         |
+| Jesús Santiago Velasco      | 8             | 2.5               |    0.5          | 1                 | 4                         |
 | **TOTAL/Día**              |               |                 |                  |                   | **4**                     |
-| **TOTAL /SPRINT (5 DÍAS)** |               |                 |                  |                   | **20**                    |
+| **TOTAL /SPRINT (5 DÍAS)** |               |                 |                  |       **5**           | **20**                    |
+
+El cálculo del esfuerzo del equipo se centra en los roles de desarrollador junior y desarrollador senior, quienes son responsables del desarrollo técnico del proyecto y de la implementación de los requisitos. Por otro lado, las horas asignadas a las actividades de Scrum, realizadas por el Product Owner y el Scrum Master, se enfocan principalmente en la gestión y facilitación del proceso Scrum. Esto incluye actividades como reuniones de grooming, planificación, revisión y retrospectivas, en lugar del desarrollo directo del proyecto..
 
 ****
 > ## Justificación del Cálculo de Esfuerzo
@@ -93,13 +95,13 @@ Estas herramientas no solo facilitan la planificación y el seguimiento de tarea
 
 > ### Horario Diario:
 
->Mi jornada comienza a las 8:30 AM y termina a las 8:00 PM, lo que equivale a 11.5 horas diarias. Este es el tiempo total con el que cuento cada día para distribuir entre distintas actividades, tanto académicas como personales.
+>Mi jornada comienza a las 8:30 AM y termina a las 4:30 PM, lo que equivale a 8 horas diarias. Este es el tiempo total con el que cuento cada día para distribuir entre distintas actividades, tanto académicas como personales.
 
 > ###  Desglose de Actividades:
 
->Otros proyectos y materias: De las 11.5 horas diarias, dedico 3 horas a otras materias y proyectos que forman parte de mi formación académica. Esto incluye clases, tareas, y otros compromisos fuera del proyecto principal.
+>Otros proyectos y materias: De las 8 horas diarias, dedico 2.5 horas a otras materias y proyectos que forman parte de mi formación académica. Esto incluye clases, tareas, y otros compromisos fuera del proyecto principal.
 Tiempo personal: Reservo 0.5 horas diarias para actividades personales, como pausas, comidas, o cualquier otra necesidad personal que surja a lo largo del día. Esto es fundamental para mantener un equilibrio y evitar el agotamiento.
-Actividades Scrum: Aproximadamente 4 horas diarias están dedicadas a las actividades relacionadas con la metodología Scrum que implemento en mi proyecto. Estas actividades incluyen la planificación del sprint, revisiones, retrospectivas, así como la gestión de mi propio progreso en los roles de Product Owner, Scrum Master . Aunque en mi caso particular, algunos de estos procesos están simplificados debido a ser el único integrante del equipo, el tiempo sigue siendo crucial para reflexionar y ajustar el trabajo de acuerdo con los objetivos del sprint.
+Actividades Scrum: Aproximadamente 1 hora diarias están dedicadas a las actividades relacionadas con la metodología Scrum que implemento en mi proyecto. Estas actividades incluyen la planificación del sprint, revisiones, retrospectivas, así como la gestión de mi propio progreso en los roles de Product Owner, Scrum Master . Aunque en mi caso particular, algunos de estos procesos están simplificados debido a ser el único integrante del equipo, el tiempo sigue siendo crucial para reflexionar y ajustar el trabajo de acuerdo con los objetivos del sprint.
 
 > ### Horas de Esfuerzo Disponible:
 
