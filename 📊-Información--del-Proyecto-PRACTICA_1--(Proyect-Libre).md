@@ -281,38 +281,39 @@ El Épico 2: Gestión de Pagos incluye las historias UH 10 y UH 11 abordan las n
 
 # ⏳ Priorización y Estimación de Requerimientos
 
-| Épico               | Área                | ID    | Historia de Usuario                                                                                                 | Estimado (horas-esfuerzo) | Prioridad | Escala de estimación (Planning Poker) |
-|---------------------|---------------------|-------|---------------------------------------------------------------------------------------------------------------------|----------------------------|-----------|---------------------------------------|
-| **EP 1**            | GESTIÓN DE USUARIOS | UH 1  | Como usuario nuevo, me gustaría poder crear una cuenta utilizando mi correo electrónico o redes sociales, para acceder al contenido. | 8                          | 1         | 8                                     |
-|                     |                     | UH 2  | Como usuario registrado, me gustaría poder iniciar sesión fácilmente para acceder al contenido.                      | 3                          | 2         | 5                                     |
-|                     |                     | UH 4  | Como administrador de la aplicación, me gustaría poder obtener una lista de todos los usuarios registrados en el sistema, para gestionar la información. | 5                          | 3         | 5                                     |
-|                     |                     | UH 5  | Como usuario, me gustaría poder cambiar entre diferentes perfiles fácilmente, para tener una experiencia personalizada según el perfil seleccionado. | 7                          | 4         | 13                                    |
-|                     |                     | UH 3  | Como usuario registrado, me gustaría poder eliminar mi cuenta del sistema, para asegurarme de que mis datos personales ya no estén almacenados. | 2.5                        | 5         | 3                                     |
-| **EP 2**            | GESTIÓN DE PAGOS    | UH 10 | Como usuario, me gustaría poder seleccionar entre diferentes métodos de pago al suscribirme, para elegir la opción que mejor me convenga. | 4                          | 6         | 3                                     |
-|                     |                     | UH 11 | Como usuario suscrito, me gustaría poder cancelar o pausar mi suscripción en cualquier momento, para tener control total sobre mis pagos y mi cuenta. | 5                          | 7         | 5                                     |
-| **EP 3**            | GESTIÓN DE CONTENIDOS | UH 6  | Como administrador de la aplicación, me gustaría poder añadir un nuevo contenido multimedia, para que esté disponible para los usuarios en la plataforma. | 5                          | 8         | 5                                     |
-|                     |                     | UH 9  | Como administrador de la aplicación, me gustaría poder actualizar la información de un contenido existente, para asegurar que los datos sean precisos. | 2                          | 9         | 2                                     |
-|                     |                     | UH 7  | Como usuario registrado, me gustaría poder ver una lista de todos los tipos de contenidos multimedia disponibles, para elegir lo que quiero consumir. | 5                          | 10        | 5                                     |
-|                     |                     | UH 8  | Como usuario registrado, me gustaría poder ver el contenido específico por su género o tipo o palabras clave con su título, para ver el producto. | 5                          | 11        | 3                                     |
-|                     |                     | UH 12 | Como usuario, me gustaría poder visualizar el contenido de forma sencilla y fácil de comprender, para navegar y seleccionar lo que deseo ver sin complicaciones. | 6                          | 12        | 5                                     |
-| **Total**           | **Horas esfuerzo**  |       |                                                                                                                     | **57.5**                   |           |                                       |
+# Tabla detallada con justificación de estimación
 
+| **Épico**             | **Área**               | **ID**  | **Historia de Usuario**                                                                 | **Estimado (horas-esfuerzo)** | **Prioridad** | **Justificación de la estimación**                                                                                                                                                       |
+|-----------------------|------------------------|---------|-----------------------------------------------------------------------------------------|-------------------------------|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **EP 1**              | GESTIÓN DE USUARIOS     | **UH 1**| Como usuario nuevo, me gustaría poder crear una cuenta utilizando mi correo electrónico o redes sociales, para acceder al contenido. | 8                             | 1             | Complejidad alta debido a integraciones con redes sociales y validaciones necesarias. Es esencial para el negocio.                                                                          |
+|                       |                        | **UH 2**| Como usuario registrado, me gustaría poder iniciar sesión fácilmente para acceder al contenido.                                  | 3                             | 2             | Baja complejidad (autenticación estándar). Prioridad alta, pues es esencial para el flujo del usuario.                                                                                      |
+|                       |                        | **UH 5**| Como usuario, me gustaría poder cambiar entre diferentes perfiles fácilmente, para tener una experiencia personalizada según el perfil seleccionado. | 7                             | 4             | Complejidad moderada-alta por el manejo de múltiples perfiles por cuenta. Mejora la experiencia del usuario.                                                                                |
+|                       |                        | **UH 3**| Como usuario registrado, me gustaría poder eliminar mi cuenta del sistema, para asegurarme de que mis datos personales ya no estén almacenados.         | 2.5                           | 5             | Baja complejidad, implica eliminación de datos en la base de datos y notificaciones.                                                                                                        |
+| **EP 2**              | GESTIÓN DE PAGOS        | **UH 10**| Como usuario, me gustaría poder seleccionar entre diferentes métodos de pago al suscribirme, para elegir la opción que mejor me convenga.               | 4                             | 6             | Complejidad moderada por las integraciones con sistemas de pago externos. Es crítico para generar ingresos.                                                                                 |
+|                       |                        | **UH 11**| Como usuario suscrito, me gustaría poder cancelar o pausar mi suscripción en cualquier momento, para tener control total sobre mis pagos y mi cuenta.    | 5                             | 7             | Complejidad media por la necesidad de manejar el estado de las suscripciones y la interacción con la API de pagos.                                                                          |
+| **EP 3**              | GESTIÓN DE CONTENIDOS   | **UH 6**| Como administrador de la aplicación, me gustaría poder añadir un nuevo contenido multimedia, para que esté disponible para los usuarios en la plataforma.| 5                             | 8             | Moderada complejidad debido a la integración con la base de datos de contenidos. Depende de la gestión de usuarios y pagos.                                                                 |
+|                       |                        | **UH 9**| Como administrador de la aplicación, me gustaría poder actualizar la información de un contenido existente, para asegurar que los datos sean precisos.   | 2                             | 9             | Baja complejidad, solo implica edición de registros en la base de datos.                                                                                                                   |
+|                       |                        | **UH 7**| Como usuario registrado, me gustaría poder ver una lista de todos los tipos de contenidos multimedia disponibles, para elegir lo que quiero consumir.    | 5                             | 10            | Complejidad media por la interacción con la base de datos y API de búsqueda.                                                                                                               |
+|                       |                        | **UH 8**| Como usuario registrado, me gustaría poder ver el contenido específico por su género o tipo o palabras clave con su título, para ver el producto.        | 5                             | 11            | Moderada complejidad por la implementación de filtros avanzados.                                                                                                                           |
+| **Total**             |                         |         |                                                                                         | **57.5 horas esfuerzo**        |               |                                                                                                                                                                                           |
+
+***
 
 >## Justificación de la estimación de los requisitos
 
 Para justificar la estimación de los requisitos, desglosamos más claramente los criterios utilizados para priorizar y estimar el esfuerzo de cada historia de usuario, relacionando valor para el negocio, dependencias técnicas, complejidad técnica y valor para el usuario. Cada uno de estos factores fue clave para definir tanto la prioridad como la cantidad de horas estimadas.
 
->### 1. Valor para el negocio
+### 1. Valor para el negocio
 >El objetivo principal de la plataforma es captar usuarios y generar ingresos a través de suscripciones. Por lo tanto, las funcionalidades relacionadas con el registro de usuarios, la gestión de cuentas y la realización de pagos son esenciales. Estas funcionalidades forman la base del flujo de trabajo de la plataforma, siendo imprescindibles para su éxito comercial. Sin estos elementos fundamentales, el modelo de negocio no podría sostenerse, ya que no habría usuarios ni ingresos.
 
 > * Ejemplo: UH 1 (Crear cuenta). La historia de usuario que permite a los usuarios crear una cuenta es una puerta de entrada esencial. Sin esta funcionalidad, los usuarios no podrían interactuar con la plataforma, lo que hace imposible que puedan consumir contenidos o suscribirse a los servicios. Debido a su importancia estratégica, tiene alta prioridad y una estimación de 8 horas debido a la complejidad de las integraciones con redes sociales y validaciones.
 
-Otras funcionalidades, como el método de pago (UH 10), también son críticas para asegurar que los usuarios puedan pagar y activar sus suscripciones, lo cual es clave para asegurar ingresos.
+>Otras funcionalidades, como el método de pago (UH 10), también son críticas para asegurar que los usuarios puedan pagar y activar sus suscripciones, lo cual es clave para asegurar ingresos.
 
 > * Ejemplo: UH 10 (Selección de método de pago). Aunque la complejidad técnica de esta historia es menor que la creación de cuentas, es esencial para generar ingresos. Se estimaron 4 horas por la necesidad de integrarse con sistemas de pago de terceros.
 
 
->### 2. Dependencias técnicas
+### 2. Dependencias técnicas
 
 >Se consideraron cuidadosamente las interdependencias entre las historias de usuario. Algunas funcionalidades no pueden implementarse antes de que otras estén completadas. Esto influye en la secuencia de desarrollo, ya que las dependencias técnicas dictan qué historias deben completarse primero.
 
@@ -320,7 +321,7 @@ Otras funcionalidades, como el método de pago (UH 10), también son críticas p
 
 >Por esta razón, la historia UH 6 (Añadir contenido multimedia) se priorizó después de la implementación de los módulos de usuarios y pagos, con una estimación de 5 horas debido a las integraciones necesarias con las bases de datos de contenido.
 
->### 3. Complejidad técnica (Planning Poker)
+### 3. Complejidad técnica (Planning Poker)
 
 >Se empleó la técnica de Planning Poker para evaluar la complejidad y el esfuerzo necesario para implementar cada historia de usuario. Este proceso colaborativo involucró a todos los miembros del equipo, quienes aportaron sus perspectivas sobre las tareas y la lógica subyacente de cada funcionalidad. Se consideraron varios factores:
 
@@ -333,7 +334,7 @@ Cada historia fue evaluada individualmente y se acordó el esfuerzo en horas. Hi
 
 >Por otro lado, historias más simples, como UH 3 (Eliminar cuenta), solo implican la eliminación de datos y notificaciones, lo que llevó a una estimación de 2.5 horas.
 
->### 4. Valor para el usuario
+### 4. Valor para el usuario
 
 >Se dio prioridad a las funcionalidades que mejoran directamente la experiencia del usuario, una vez que se cubrieron los elementos críticos (usuarios y pagos). Esto incluye características como la personalización de perfiles, la búsqueda avanzada de contenido, y la visualización optimizada de los mismos. Estas funcionalidades son clave para mejorar la satisfacción y retención de usuarios a largo plazo.
 
