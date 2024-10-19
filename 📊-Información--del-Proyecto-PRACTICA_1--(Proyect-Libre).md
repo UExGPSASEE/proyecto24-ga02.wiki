@@ -247,4 +247,5 @@ Criterios de Aceptación:
 
 ***
 
+# Relaciones entre requisitos
 
