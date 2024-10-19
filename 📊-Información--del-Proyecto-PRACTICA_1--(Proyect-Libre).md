@@ -281,8 +281,6 @@ El Épico 2: Gestión de Pagos incluye las historias UH 10 y UH 11 abordan las n
 
 # ⏳ Priorización y Estimación de Requerimientos
 
-# Tabla detallada con justificación de estimación
-
 | **Épico**             | **Área**               | **ID**  | **Historia de Usuario**                                                                 | **Estimado (horas-esfuerzo)** | **Prioridad** | **Justificación de la estimación**                                                                                                                                                       |
 |-----------------------|------------------------|---------|-----------------------------------------------------------------------------------------|-------------------------------|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **EP 1**              | GESTIÓN DE USUARIOS     | **UH 1**| Como usuario nuevo, me gustaría poder crear una cuenta utilizando mi correo electrónico o redes sociales, para acceder al contenido. | 8                             | 1             | Complejidad alta debido a integraciones con redes sociales y validaciones necesarias. Es esencial para el negocio.                                                                          |
