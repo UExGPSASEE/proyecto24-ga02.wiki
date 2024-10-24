@@ -34,7 +34,7 @@ Jesús Santiago Velasco
 * Feedback Recibido: Integrar retroalimentación informal en el desarrollo.
 
 
-👏 Decisiones tomadas:
+👏 Decisiones
 
 * Documentar el progreso y aprendizajes obtenidos.
 * Modificar prioridades del Product Backlog según necesidades actuales.
@@ -59,7 +59,7 @@ Jesús Santiago Velasco
 * Evaluar el uso de ProjectLibre para facilitar la planificación
 * Dudas sobre las Epicas y sprints .
 
-👏 Decisiones tomadas:
+👏 Decisiones:
 
 terminar la elaboración de la planificación para tenerlo listo para la entrega .
 investigar ProjectLibre para realizar la planificación.
@@ -87,6 +87,43 @@ Ajustar los requisitos y la planificación según lo discutido.
 
 
 ### Reunión 1: 07 de octubre de 2024 (semana 3)
+
+
+👤 Participante:
+
+Jesús Santiago Velasco
+
+🧾 Temas Tratados:
+
+* Errores en Épicas y Sprints:
+* Planificación: se encontraron  muchos errores falta de gráficos y desorden de memoria 
+* Informe de la Práctica 2
+
+👏 Decisiones:
+
+Corregir  el proyecto y retrasar el informe de la proyecto 2 
+
+
+### Reunión 2: 11 de octubre de 2024 (fin de la semana 3)
+
+👤 Participante:
+
+Jesús Santiago Velasco
+
+🧾 Temas Tratados:
+
+
+Feedback sobre el Primer Trabajo: Discutir los comentarios y sugerencias recibidas sobre el primer trabajo.
+avanzar con  el informe de proyecto 2 
+
+👏 Decisiones:
+
+Implementar el feedback recibido en el primer trabajo para mejorar la calidad del segundo trabajo.
+se definió la fecha para realizar  segundo trabajo para que se complete a tiempo.
+
+
+***
+
 
 
 
