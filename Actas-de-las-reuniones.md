@@ -1,7 +1,7 @@
 
-# Semana ( 23 septiembre 2024 - 27 septiembre 2024 ) 
+# 📅  Semana ( 23 septiembre 2024 - 27 septiembre 2024 ) 
 
-## 📅 Reunión 1: 25 de septiembre de 2024 (Semana 1)
+### Reunión 1: 25 de septiembre de 2024 (Semana 1)
 
 👤 Participante:
 
@@ -20,7 +20,7 @@ Jesús Santiago Velasco
 * Iniciar a crear las historias de usuario mas esenciales para no saturarme la carga de trabajo . 
 * Planificar la revisión con externo para resibir feedback. 
 
-## 📅 Reunión 2: 27 de septiembre de 2024 (Fin de la semana 1 )
+### Reunión 2: 27 de septiembre de 2024 (Fin de la semana 1 )
 
 👤  Participante:
 
