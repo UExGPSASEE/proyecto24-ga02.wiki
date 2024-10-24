@@ -28,17 +28,58 @@ Jesús Santiago Velasco
 
 🧾 Temas Tratados:
 
-Progreso: Revisar historias de usurario completadas .
-Obstáculos: Identificar y buscar soluciones a problemas surgidos.
-Ajustes en Prioridades: Reflexionar sobre el Product Backlog y realizar ajustes.
-Feedback Recibido: Integrar retroalimentación informal en el desarrollo.
+* Progreso: Revisar historias de usurario completadas .
+* Obstáculos: Identificar y buscar soluciones a problemas surgidos.
+* Ajustes en Prioridades: Reflexionar sobre el Product Backlog y realizar ajustes.
+* Feedback Recibido: Integrar retroalimentación informal en el desarrollo.
 
 
-👏  Decisiones tomadas :
+👏 Decisiones tomadas:
 
-Documentar el progreso y aprendizajes obtenidos.
-Modificar prioridades del Product Backlog según necesidades actuales.
-cambiar historias de usuarios ademas de definir su complejidad 
+* Documentar el progreso y aprendizajes obtenidos.
+* Modificar prioridades del Product Backlog según necesidades actuales.
+* cambiar historias de usuarios ademas de definir su complejidad 
 
 ***
+
+# 📅  Semana 2 ( 30 septiembre 2024 - 4 octubre 2024 ) 
+
+### Reunión 1: 30 de septiembre de 2024 (Semana 2)
+
+
+👤 Participante:
+
+Jesús Santiago Velasco
+
+🧾 Temas Tratados:
+
+* Conocimiento de la Aplicación: Reflexionar sobre historias de usuario por ASEE.
+* Definición de como repartir las tareas en los diferentes roles que estoy asignados (Todos) .
+* Proceso de Desarrollo: Detallar el proceso de desarrollo.
+* Evaluar el uso de ProjectLibre para facilitar la planificación
+* Dudas sobre las Epicas y sprints .
+
+👏 Decisiones tomadas:
+
+terminar la elaboración de la planificación para tenerlo listo para la entrega .
+investigar ProjectLibre para realizar la planificación.
+
+### Reunión 2: 02 de octubre de 2024 (Fin de la semana 2)
+
+👤 Participante:
+
+Jesús Santiago Velasco
+
+🧾 Temas Tratados:
+
+Requisitos: Reducir y concretar el número de requisitos.
+Planificación: Realizar planificación por épica y por sprint.
+Requisitos No Funcionales: Considerar que son implícitos en los requisitos funcionales.
+
+👏  Decisiones:
+
+Ajustar los requisitos y la planificación según lo discutido.
+
+
+*** 
 
