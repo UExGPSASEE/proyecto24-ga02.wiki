@@ -1,7 +1,6 @@
 Motivo de 2 reuniones de la semana : 
 
-https://github.com/UExGPSASEE/proyecto24-ga02/wiki/👤-Información-del-Equipo-de-Trabajo-GA02#-scrum-adaptado
-
+https://github.com/UExGPSASEE/proyecto24-ga02/wiki/👤-Información-del-Equipo-de-Trabajo-GA02#%EF%B8%8F-metodología-a-seguir
 
 
 # 📅  Semana ( 23 septiembre 2024 - 27 septiembre 2024 ) 
