@@ -1,3 +1,6 @@
+Motivo de 2 reuniones de la semana : 
+
+
 
 # 📅  Semana ( 23 septiembre 2024 - 27 septiembre 2024 ) 
 
