@@ -124,8 +124,70 @@ se definió la fecha para realizar  segundo trabajo para que se complete a tiemp
 
 ***
 
+# 📅  Semana 5  ( 14 octubre 2024 - 18 octubre 2024 ) 
+
+
+### Reunión 1: 14 de octubre de 2024 (semana 5)
+
+
+👤 Participante:
+
+Jesús Santiago Velasco
+
+🧾 Temas Tratados:
+
+* Revisión de Fallos: Analizar los fallos que se encontraron en el feedback de la semana anterior 
+* Dudas sobre JIRA
+
+👏 Decisiones:
+
+* Aclarar el uso de JIRA .
+* iniciar  con el informe de proyecto 2 
 
 
 
+### Reunión 2: 17 de octubre de 2024 (fin de la semana 5)
 
+👤 Participante:
+
+Jesús Santiago Velasco
+
+🧾 Temas Tratados:
+
+* Discutí los avances en el informe del Proyecto 2, asegurando que todos los elementos necesarios estuvieran cubiertos.
+* Revisé el uso de JIRA estuviera  familiarizado con la herramienta y resolviendo dudas adicionales.
+* Planificación del proyecto en jira .
+
+👏 Decisiones:
+
+ * iniciar a. con la creación de del proyecto completo en jira 
+
+
+# 📅  Semana 6  ( 21 octubre 2024 - 25 octubre 2024 ) 
+
+
+### Reunión 1: 21 de octubre de 2024 (semana 6)
+
+
+👤 Participante:
+
+Jesús Santiago Velasco
+
+🧾 Temas Tratados:
+
+* Revisión de avances en el proyecto en jira. 
+* dudas de como invitar a los profesorados en jira.
+* fechas indecisas en jira 
+* dudas de los elementos de las incidencias 
+* descripciones en jira 
+
+
+👏 Decisiones:
+
+* Ver videos de  apoyo para resolver cualquier duda sobre el uso de JIRA.
+* Iniciar con el Informe del Proyecto 2
+* Establecer Fechas Claras: Actualizar las fechas de las tareas en JIRA para evitar confusiones futuras.
+* completar lo elementos de las incidencias, épicas , sprints 
+
+### Reunión 2: 25 de octubre de 2024 (semana 6)
 
