@@ -83,3 +83,12 @@ Ajustar los requisitos y la planificación según lo discutido.
 
 *** 
 
+# 📅  Semana 3  ( 7 octubre 2024 - 11 octubre 2024 ) 
+
+
+### Reunión 1: 07 de octubre de 2024 (semana 3)
+
+
+
+
+
