@@ -27,14 +27,14 @@ Para cada miembro simulado del equipo, se definieron descripciones claras junto 
 
 ***
 
-## Detalles de la creación de Epicas , Sprints e Incidencias 
+## 👨🏼‍💻 Detalles de la creación de Epicas , Sprints e Incidencias 
 
-### Incidencias 
+### Incidencias (hu)
 
-Hasta el momento, se han creado las  incidencias en Jira. Estas incidencias incluyen detalles importantes, como la persona asignada y el equipo supervisor. La persona asignada recibe notificaciones en tiempo real sobre los cambios en su incidencia, mientras que el equipo supervisor puede monitorear el progreso sin necesidad de actualizaciones constantes.
+Hasta el momento, se han creado las  incidencias en Jira (historias de usuario). Estas incidencias incluyen detalles importantes, como la persona asignada y el equipo supervisor. La persona asignada recibe notificaciones en tiempo real sobre los cambios en su incidencia, mientras que el equipo supervisor puede monitorear el progreso sin necesidad de actualizaciones constantes y claro la descripción de cada una de estas .
 
 Las incidencias cuentan con una asignación de puntos de historia, calculados a través de la técnica Planning Poker, y una duración estimada de acuerdo con las horas de esfuerzo semanales configuradas en Jira. Esta duración se obtiene
-en las estimación de los requisitos link para revisar .
+en las estimación de los requisitos le dejo  link si quiere revisarlo  https://github.com/UExGPSASEE/proyecto24-ga02/wiki/📊-Información-del-Proyecto-PRACTICA_1#-priorización-y-estimación-de-requerimientos .
 
 Cada incidencia incluye etiquetas para facilitar su clasificación y seguimiento:
 
@@ -44,14 +44,54 @@ Cada incidencia incluye etiquetas para facilitar su clasificación y seguimiento
 
 **Además, se han vinculado incidencias relacionadas entre sí, y se ha documentado el motivo de cada vinculación en los comentarios de cada historia de usuario para una mayor transparencia.**
 
+<img width="1125" alt="image" src="https://github.com/user-attachments/assets/d1209a3b-581e-48af-919b-65db3321f131">
+
+
+>Por ejemplo en la imagen , en la Historia de Usuario 1 (HU1), la duración estimada en la imagen muestra 2 días. Dado que el trabajo diario está configurado en 4 horas, esto significa que la estimación total para HU1 es de 8 horas.
+
+<img width="1112" alt="image" src="https://github.com/user-attachments/assets/f04d4e1f-5a5d-4156-a45b-5f2384640a5c">
+
+>En esta imagen, se observan las incidencias vinculadas o relacionadas con la Historia de Usuario 1 (HU1). Además, en la parte inferior se puede ver un comentario que explica el motivo de estas vinculaciones, proporcionando contexto y claridad sobre la relación entre incidencia . 
+
+
+
+### Sprints 
+
+Se han creado cuatro sprints, cada uno con una duración de una semana, de lunes a viernes. Cada sprint tiene un objetivo específico y una fecha de inicio (lunes) y de finalización (viernes) que marcan su cumplimiento.
+
+
+algunos de los sprint tienen una duración estimada de 3 días o 4 días , aunque esta duración puede variar en la práctica. Las subtareas del proyecto, así como las reuniones de grooming y review, aún no se han definido, lo cual explica algunos ajustes en la estimación de las tareas y porque en jira marca la duración de los sprints días .
+
+<img width="987" alt="image" src="https://github.com/user-attachments/assets/ecabf4f8-74bc-40b8-94f9-b46940aea9aa">
+
+
+### Epicas 
+
+Se han definido tres épicas, cada una con una fecha de inicio correspondiente al comienzo de sus historias de usuario y una fecha de finalización (RECORDEMOS QUE ESTAS FECHAS SON ESTIMADAS PUEDEN CAMBIAR). Estas épicas también tienen relaciones entre sí, las cuales se detallan en los comentarios de cada una para una mejor comprensión del flujo y la conexión entre ellas.
+
+Aunque solo haya un integrante en el equipo, todas las épicas están supervisadas como un esfuerzo conjunto del equipo, ya que abarcan un total de dos sprints, lo cual representa una carga significativa. Cada épica incluye etiquetas que facilitan su identificación: una etiqueta indica a qué épica pertenece cada tarea (EPIC) y otra específica que se trata de una épica (EQUE EPIC).
+
+Además, cada épica cuenta con una descripción detallada para comprender su alcance y objetivos.
+
+<img width="1131" alt="image" src="https://github.com/user-attachments/assets/dc488449-363c-4890-8d9a-0ac6cebeb108">
+
+***
+
+<img width="705" alt="image" src="https://github.com/user-attachments/assets/1662e5d9-b409-483b-b7cf-c8372ff71cbb">
 
 
 
 
+***
 
 
+## 🖼️ IMAGEN DE LAS RELACIONES EN JIRA 
+
+Esta imagen destaca únicamente las relaciones de bloqueo, ya que es el tipo de vinculación que Jira resalta con mayor énfasis.
+
+<img width="1027" alt="image" src="https://github.com/user-attachments/assets/51819dd3-2f6d-4e02-965f-2cc88222a66a">
 
 
-
+## 
 
 
