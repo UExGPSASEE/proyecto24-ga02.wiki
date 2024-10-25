@@ -193,5 +193,21 @@ Jesús Santiago Velasco
 * Establecer Fechas Claras: Actualizar las fechas de las tareas en JIRA para evitar confusiones futuras.
 * completar lo elementos de las incidencias, épicas , sprints 
 
-### Reunión 2: 25 de octubre de 2024 (semana 6)
+### Reunión 2: 25 de octubre de 2024 (fin de la semana 6)
 
+👤 Participante:
+
+Jesús Santiago Velasco
+
+🧾 Temas Tratados:
+
+* Revisión  completa del  proyecto en jira. 
+* dudas del informe 
+* relación de las intendencias y etiquetas  
+
+
+👏 Decisiones:
+
+* corregir algunos detalles del informe 
+* agrega las etiquetas alas incidencias y explicarlo en el informe 
+* ver el video de zoom de la configuración de jira si abarco todos los puntos  
