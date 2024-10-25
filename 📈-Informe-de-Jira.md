@@ -33,7 +33,8 @@ Para cada miembro simulado del equipo, se definieron descripciones claras junto 
 
 Hasta el momento, se han creado las  incidencias en Jira. Estas incidencias incluyen detalles importantes, como la persona asignada y el equipo supervisor. La persona asignada recibe notificaciones en tiempo real sobre los cambios en su incidencia, mientras que el equipo supervisor puede monitorear el progreso sin necesidad de actualizaciones constantes.
 
-Las incidencias cuentan con una asignación de puntos de historia, calculados a través de la técnica Planning Poker, y una duración estimada de acuerdo con las horas de esfuerzo semanales configuradas en Jira. Esta duración también se adapta a la estimación de tiempo de trabajo establecida para el equipo.
+Las incidencias cuentan con una asignación de puntos de historia, calculados a través de la técnica Planning Poker, y una duración estimada de acuerdo con las horas de esfuerzo semanales configuradas en Jira. Esta duración se obtiene
+en las estimación de los requisitos link para revisar .
 
 Cada incidencia incluye etiquetas para facilitar su clasificación y seguimiento:
 
@@ -42,6 +43,7 @@ Cada incidencia incluye etiquetas para facilitar su clasificación y seguimiento
 * HU: Identifica la historia de usuario correspondiente.
 
 **Además, se han vinculado incidencias relacionadas entre sí, y se ha documentado el motivo de cada vinculación en los comentarios de cada historia de usuario para una mayor transparencia.**
+
 
 
 
