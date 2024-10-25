@@ -14,4 +14,27 @@ Con esta configuración, obtenemos una estimación precisa para cada incidencia.
 <img width="833" alt="image" src="https://github.com/user-attachments/assets/7f0ad19e-8cd5-40be-854e-1228cd5edf74">
 
 
+### 👤 Creación del Equipo de trabajo : 
+
+Dado que el equipo está compuesto por una sola persona, se crearon varias cuentas en Jira para simular un equipo completo. Esto permite dar visibilidad a un entorno de trabajo colaborativo, lo que contribuye a cumplir con los objetivos de la materia de manera organizada y estructurada.
+
+Para cada miembro simulado del equipo, se definieron descripciones claras junto con sus roles específicos, tal como se muestra en la imagen adjunta. Esta configuración permite organizar las tareas y responsabilidades de forma visual, reflejando una estructura de equipo eficaz y alineada con los objetivos del proyecto.
+
+<img width="975" alt="image" src="https://github.com/user-attachments/assets/71c2bcd9-74cb-48e0-875d-f63778a51a53">
+
+
+### Detállales de las Incidencias (HU)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
