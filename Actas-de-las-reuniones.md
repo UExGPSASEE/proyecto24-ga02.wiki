@@ -211,3 +211,34 @@ Jesús Santiago Velasco
 * corregir algunos detalles del informe 
 * agrega las etiquetas alas incidencias y explicarlo en el informe 
 * ver el video de zoom de la configuración de jira si abarco todos los puntos  
+
+# 📅  Semana 7  ( 4 de Noviembre 2024 - 8 de Noviembre 2024 ) 
+
+
+### Reunión 1: 4 de Noviembre de 2024 (semana 7)
+
+
+👤 Participante:
+
+Jesús Santiago Velasco
+
+
+🧾 Temas Tratados:
+
+* Inicio del Sprint 1
+* Revisión de las HU si son posibles de realizar
+* Creación de las subtareas e tareas en jira 
+* Proyect libre del Sprint 1 
+* Revisión de VScode con jira y github
+* Modificación de fechas en jira 
+* Planificación del sprint 1 
+
+
+👏 Decisiones:
+
+* Viabilidad de las Historias de Usuario en el Sprint 1
+* Desglose en Tareas y Subtarea
+* Ajuste de Fechas en Jira e proyect libre 
+* Herramientas de trabajo ya funcionando  
+
+
