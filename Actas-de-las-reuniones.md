@@ -241,4 +241,27 @@ Jesús Santiago Velasco
 * Ajuste de Fechas en Jira e proyect libre 
 * Herramientas de trabajo ya funcionando  
 
+### Reunión 2: 8 de Noviembre de 2024 (Fin de la semana 7)
+👤 Participante:
 
+Jesús Santiago Velasco
+
+
+🧾 Temas Tratados:
+
+* Revisión de los avances en las subtareas del Sprint 1
+* Verificación de estimaciones de tiempo en Jira para cada subtarea
+* Evaluación de pruebas en Postman y validaciones iniciales de endpoints
+* Discusión sobre implementación de control de versiones en GitHub para evitar errores en producción
+* Análisis de la integración entre Jira y GitHub y seguimiento de cambios en el repositorio
+* Revisión de las necesidades adicionales de documentación para las tareas completadas
+* Identificación de posibles ajustes en el flujo de trabajo para mejorar la eficiencia
+
+👏 Decisiones:
+
+* Confirmar ajustes en estimaciones de tareas en Jira para mayor precisión en futuros sprints
+* Implementar una revisión de código obligatoria en GitHub antes de realizar merges a la rama principal, con el fin de prevenir bugs
+* Configurar GitHub para que verifique automáticamente el código antes de cada integración, asegurando que se detecten errores de sintaxis y estilo
+* Continuar utilizando Postman para la validación de endpoints antes de subir los cambios a producción
+* Crear documentación adicional para tareas completadas para asegurar un historial claro de las implementaciones
+* Mantener reuniones de revisión de estado cada semana para alinear avances y resolver problemas de manera ágil
