@@ -265,3 +265,33 @@ Jesús Santiago Velasco
 * Continuar utilizando Postman para la validación de endpoints antes de subir los cambios a producción
 * Crear documentación adicional para tareas completadas para asegurar un historial claro de las implementaciones
 * Mantener reuniones de revisión de estado cada semana para alinear avances y resolver problemas de manera ágil
+
+# 📅  Semana 8  (11 de Noviembre 2024 - 15 de Noviembre 2024 ) 
+
+
+### Reunión 1: 4 de Noviembre de 2024 (semana 8)
+
+
+👤 Participante:
+
+Jesús Santiago Velasco
+
+
+🧾 Temas Tratados:
+
+* Inicio del Sprint 2
+* Revisión de las HU si son posibles de realizar
+* Creación de las subtareas e tareas en jira 
+* Proyect libre del Sprint 2
+* Revision de Git Hub Action
+* Modificación de Ramas en Git Hub
+* Planificación del sprint 2
+
+
+👏 Decisiones:
+
+* Viabilidad de las Historias de Usuario en el Sprint 1
+* Desglose en Tareas y Subtarea
+* Ajuste de Git Hub
+* creación del Git Hub Action
+
