@@ -290,8 +290,55 @@ Jesús Santiago Velasco
 
 👏 Decisiones:
 
-* Viabilidad de las Historias de Usuario en el Sprint 1
+* Viabilidad de las Historias de Usuario en el Sprint 2
 * Desglose en Tareas y Subtarea
 * Ajuste de Git Hub
 * creación del Git Hub Action
 
+### Reunión 2: 15 de Noviembre de 2024 (Fin de la semana 8)
+
+
+👤 Participante:
+
+Jesús Santiago Velasco
+
+
+🧾 Temas Tratados:
+
+* Revisión del Sprint 2: progreso y resultados obtenidos.
+* Identificación de bloqueos y estrategias para resolverlos.
+* Evaluación de las tareas completadas vs. tareas pendientes.
+* Actualización de la herramienta Jira con el estado actual de las tareas.
+* Verificación de la funcionalidad de GitHub Actions implementadas.
+* Ajuste y optimización de las ramas en GitHub.
+* Preparación para la revisión final del Sprint 2.
+
+👏 Decisiones:
+
+* Mantener el flujo de trabajo implementado en GitHub tras ajustes realizados.
+* Establecer un proceso de revisión semanal para optimizar el uso de Jira.
+* Planificar tareas pendientes para el siguiente Sprint de manera más granular.
+* Implementar ajustes menores en GitHub Actions basados en pruebas realizadas.
+* Organizar una reunión de seguimiento adicional para garantizar el cierre exitoso del Sprint.
+
+# 📅  Semana 9  (18 de Noviembre 2024 - 22 de Noviembre 2024 ) 
+
+
+### Reunión 1: 18 de Noviembre de 2024 (semana 9)
+👤 Participante:
+
+Jesús Santiago Velasco
+
+
+🧾 Temas Tratados:
+
+* Inicio del Sprint 3
+
+
+
+👏 Decisiones:
+
+* Viabilidad de las Historias de Usuario en el Sprint 3
+* Desglose en Tareas y Subtarea
+* Ajuste de Git Hub
+* creación del Git Hub Action
