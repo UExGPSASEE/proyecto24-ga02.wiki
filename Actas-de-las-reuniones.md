@@ -333,12 +333,14 @@ Jesús Santiago Velasco
 🧾 Temas Tratados:
 
 * Inicio del Sprint 3
-
+* Revisión de las HU si son posibles de realizar y eliminar  las que no son posibles 
+* Creación de las subtareas e tareas en jira 
+* Proyect libre del Sprint 3
+* Modificación de Ramas en Git Hub
+* Planificación del sprint 3
 
 
 👏 Decisiones:
 
 * Viabilidad de las Historias de Usuario en el Sprint 3
 * Desglose en Tareas y Subtarea
-* Ajuste de Git Hub
-* creación del Git Hub Action
