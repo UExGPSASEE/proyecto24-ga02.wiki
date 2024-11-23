@@ -98,7 +98,7 @@ A continuación, se presenta una serie de diagramas generados a partir de JIRA, 
 
 #### Informe de Velocidad:
 
-El Informe de Velocidad muestra la capacidad del equipo para completar trabajo durante los Sprints, representando el promedio de las estimaciones totales completadas en cada iteración.
+El Informe de Velocidad muestra la capacidad del equipo para completar trabajo durante el sprint 1 , representando el promedio de las estimaciones totales completadas en cada iteración.
 
 <img width="1411" alt="image" src="https://github.com/user-attachments/assets/05e681a0-728e-4d2f-9df9-876d46dfe809">
 
@@ -114,7 +114,7 @@ Este informe muestra el tiempo de trabajo dedicado al sprint y como se sale fuer
 
 #### Informe de Trabajo Completado:
 
-El Informe de Trabajo Completado refleja cómo el equipo ha gestionado las tareas durante los Sprints, permitiendo evaluar el alcance del trabajo realizado en comparación con la planificación inicial.
+El Informe de Trabajo Completado refleja cómo el equipo ha gestionado las tareas durante el sprint 1 , permitiendo evaluar el alcance del trabajo realizado en comparación con la planificación inicial.
 
 Informe de Trabajo Completado - Sprint 1
 
@@ -130,7 +130,7 @@ Leyenda:
 
 #### Informe de Trabajo Pendiente:
 
-El Informe de Trabajo Pendiente permite analizar cuánto trabajo queda por completar durante los Sprints. Este informe es útil para identificar cuellos de botella y evaluar la probabilidad de finalizar las tareas a tiempo.
+El Informe de Trabajo Pendiente permite analizar cuánto trabajo queda por completar durante el sprint 1 . Este informe es útil para identificar cuellos de botella y evaluar la probabilidad de finalizar las tareas a tiempo.
 
 Informe de Trabajo Pendiente - Sprint 1
 
