@@ -61,7 +61,7 @@ Haga click para descargar el archivo de proyecto libre del Primer sprint
 
 ## ⚙️Desarrollo en GitHub : Gestión de Ramas, Complicaciones y Soluciones (GIT) 
 
-El desarrollaron  de estas HU  se realizaron en el repositorio [UExGPSASEE-proyecto24-ga02-Usuarios(https://github.com/UExGPSASEE/UExGPSASEE-proyecto24-ga02-Usuarios) 
+El desarrollaron  de estas HU  se realizaron en el repositorio [UExGPSASEE-proyecto24-ga02-Usuarios](https://github.com/UExGPSASEE/UExGPSASEE-proyecto24-ga02-Usuarios) 
 
 Una de las principales dificultades fue la gestión de las ramas, ya que no estaba claro cómo realizar los merges ni desde qué punto debían partir las ramas. Para resolverlo, adoptamos un enfoque que nos permitió entender mejor el proceso. Este fue nuestro primer error relacionado con las ramas, y decidimos no corregirlo en ese momento, ya que es un problema que también puede ocurrir en el entorno laboral: no realizar un merge adecuado de la rama develop hacia la nueva rama de la Historia de Usuario (HU), lo que causó inconvenientes al no estar correctamente alineada con los últimos cambios. Aunque no consideramos este error grave, dado que el equipo estaba compuesto por un solo integrante y no era posible trabajar simultáneamente en distintas ramas, detectamos el problema al intentar hacer el merge.
 
@@ -82,7 +82,64 @@ se revisaron los avances del Sprint 1, destacando la verificación de las subtar
 En cuanto al desarrollo de ramas, se creó una rama sub_tarea para trabajar en las subtareas asociadas a las Historias de Usuario (HU). A pesar de que la HU de usuario fue eliminada después de una explicación detallada por parte del profesor, las HU fueron dejadas sin conflictos, aunque se requería investigar los commits en el repositorio. La discusión también permitió identificar áreas de mejora en el flujo de trabajo para futuros sprints, con el fin de optimizar la eficiencia y garantizar una mejor integración del código.
 
 
-#Informes de jira
+## 📁 Informes de jira
 
 
-#
+### como Primer informe en todas las Sub_Tareas del Sprint 1 se añadieron registros de trabajo al momento de finalizar el trabajo
+
+https://github.com/UExGPSASEE/proyecto24-ga02/wiki/Actas-de-las-reuniones#--semana-7---4-de-noviembre-2024---8-de-noviembre-2024-
+https://github.com/UExGPSASEE/proyecto24-ga02/wiki/Actas-de-las-reuniones#--semana-7---4-de-noviembre-2024---8-de-noviembre-2024-
+
+### 📊 Graficas
+
+A continuación, se presenta una serie de diagramas generados a partir de JIRA, que ilustran el progreso del equipo a través del primer sprint. Estos informes permiten analizar aspectos clave como la velocidad del equipo, el trabajo completado y el trabajo pendiente, proporcionando una visión clara del desempeño y la gestión del proyect
+
+
+#### Informe de Velocidad:
+
+El Informe de Velocidad muestra la capacidad del equipo para completar trabajo durante los Sprints, representando el promedio de las estimaciones totales completadas en cada iteración.
+
+<img width="1411" alt="image" src="https://github.com/user-attachments/assets/05e681a0-728e-4d2f-9df9-876d46dfe809">
+
+Leyenda:
+* 🔘 Confirmado (Barra gris): Representa la estimación total de trabajo planeado al inicio del Sprint.
+* 🟢 Completado (Barra verde): Refleja el trabajo efectivamente realizado al final del Sprint.
+
+Análisis del Diagrama:
+
+Este informe muestra el tiempo de trabajo dedicado al sprint y como se sale fuera de la estimación inicial 
+
+***
+
+#### Informe de Trabajo Completado:
+
+El Informe de Trabajo Completado refleja cómo el equipo ha gestionado las tareas durante los Sprints, permitiendo evaluar el alcance del trabajo realizado en comparación con la planificación inicial.
+
+Informe de Trabajo Completado - Sprint 1
+
+<img width="1441" alt="image" src="https://github.com/user-attachments/assets/51b91c6d-4801-4330-ab16-b5a57582bc90">
+
+Leyenda:
+* 🟢 Línea verde (Trabajo completado): Representa las horas de trabajo realizadas.
+* 🔘 Línea gris (Directriz): Indica el ritmo ideal de evolución del Sprint.
+* 🔴 Línea roja (Alcance del trabajo): Muestra las horas de trabajo planificadas inicialmente.
+
+
+***
+
+#### Informe de Trabajo Pendiente:
+
+El Informe de Trabajo Pendiente permite analizar cuánto trabajo queda por completar durante los Sprints. Este informe es útil para identificar cuellos de botella y evaluar la probabilidad de finalizar las tareas a tiempo.
+
+Informe de Trabajo Pendiente - Sprint 1
+
+<img width="1445" alt="image" src="https://github.com/user-attachments/assets/2dade7b7-3821-492a-a0d5-1b7c10199d20">
+
+***
+Leyenda:
+* 🔴 Línea roja (Trabajo restante): Representa la cantidad de trabajo que queda por realizar.
+* 🔘 Línea gris (Línea de guía): Indica el ritmo ideal hacia la finalización del Sprin
+
+Análisis del Diagrama:
+
+El progreso del equipo en el Sprint refleja una reducción constante del trabajo pendiente. En la mayoría de los casos este diagrama es un espejo al diagrama de Trabajo Completado, debido a que a medida que se completa una tarea, el tiempo de esta es imputada y se marca como completada, reduciendo la cantidad de trabajo pendiente.
