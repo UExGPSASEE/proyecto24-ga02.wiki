@@ -8,7 +8,7 @@ Este informe describe cómo gestionar la configuración, integrar herramientas d
 
 El proyecto descrito fue desarrollado por un único integrante, Jesús Santiago Velasco, y sigue un proceso ágil estructurado, basado en la metodología Scrum.
 
-### Informe sobre la Implementación de la Metodología Scrum en la Gestión de Sprints
+### 🔁Informe sobre la Implementación de la Metodología Scrum en la Gestión de Sprints
  
 1. Sesiones de Planning Grooming
 Durante estas sesiones:
@@ -43,7 +43,7 @@ En las Sprint Retrospectives, se revisó si el tiempo estimado para las tareas f
 
 ***
 
-### Gestión del Desarrollo con GIT
+### 📁Gestión del Desarrollo con GIT
 
 1. Organización del Repositorio
 
@@ -67,7 +67,7 @@ En las Sprint Retrospectives, se revisó si el tiempo estimado para las tareas f
 
 ***
 
-### Uso de Herramientas de Integración Continua
+### ⚙️Uso de Herramientas de Integración Continua
 
 1. Jira Seguimiento de Tareas:
 
@@ -97,7 +97,7 @@ En las Sprint Retrospectives, se revisó si el tiempo estimado para las tareas f
 
 ***
 
-### Flujo de Trabajo en Visual Studio Code
+### 🔃Flujo de Trabajo en Visual Studio Code
 
 
 1.Integración de Extensiones:
