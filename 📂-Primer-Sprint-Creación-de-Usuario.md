@@ -43,6 +43,7 @@ Haga click para descargar el archivo de proyecto libre del Primer sprint
 #### Imagen de sprint en Jira
 
 `Esta imagen fue tomada de las incidencias en Jira debido a que, cuando se completa un sprint, desaparece del Product Backlog`
+
 <img width="331" alt="image" src="https://github.com/user-attachments/assets/78376c85-12ff-4537-817c-6f29d20948d0">
 
 
