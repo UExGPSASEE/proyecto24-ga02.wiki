@@ -55,11 +55,23 @@ Haga click para descargar el archivo de proyecto libre del Primer sprint
 
 <img width="1461" alt="image" src="https://github.com/user-attachments/assets/6442d9e2-633d-456c-8dcc-6419bbc7f0d8">
 
+***
 
-#como fue el flujo de trabajo costará las Ramas complicaciones, dificultades como lo sobrellevamos 
+## ⚙️Desarrollo en GitHub : Gestión de Ramas, Complicaciones y Soluciones (GIT) 
+
+El desarrollaron  de estas HU  se realizaron en el repositorio [UExGPSASEE-proyecto24-ga02-Usuarios(https://github.com/UExGPSASEE/UExGPSASEE-proyecto24-ga02-Usuarios) 
+
+Una de las principales dificultades fue la gestión de las ramas, ya que no estaba claro cómo realizar los merges ni desde qué punto debían partir las ramas. Para resolverlo, adoptamos un enfoque que nos permitió entender mejor el proceso. Este fue nuestro primer error relacionado con las ramas, y decidimos no corregirlo en ese momento, ya que es un problema que también puede ocurrir en el entorno laboral: no realizar un merge adecuado de la rama develop hacia la nueva rama de la Historia de Usuario (HU), lo que causó inconvenientes al no estar correctamente alineada con los últimos cambios. Aunque no consideramos este error grave, dado que el equipo estaba compuesto por un solo integrante y no era posible trabajar simultáneamente en distintas ramas, detectamos el problema al intentar hacer el merge.
+
+Como se muestra en la imagen a continuación, se creó una rama sub_tarea para desarrollar las subtareas asociadas a cada HU. Además, es importante señalar que la HU de usuario de este sprint fue eliminada tras recibir una explicación más detallada por parte del profesor del laboratorio de GPS. A pesar de ello, dejamos ambas HU sin conflictos, aunque fue necesario investigar más a fondo en el repositorio para revisar los commits.
+
+<img width="1028" alt="image" src="https://github.com/user-attachments/assets/7c07ff0b-2360-472f-ab89-aceff5e79b10">
 
 
 
+Finalmente, estas dificultades fueron resueltas durante el proceso de desarrollo
+
+por otra parte en los nombramientos de los commits no tuvimos dificultad ninguna 
 
 #Sprint  Review 
 
