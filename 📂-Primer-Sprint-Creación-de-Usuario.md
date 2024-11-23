@@ -10,11 +10,11 @@ Se revisaron las Historias de Usuario asignadas al Sprint 1 para evaluar su viab
 
 ### Historias de Usuario Revisadas
 
-1. `HU_1.Crear una Cuenta`
+*  `HU_1.Crear una Cuenta`
 
-2. `HU_4.Ver a Todos los Usuarios`
+*  `HU_4.Ver a Todos los Usuarios`
 
-3. `HU_2.Crear un Inicio de Seccion`
+*  `HU_2.Crear un Inicio de Seccion`
 
 
 2. Desglose de Historias de Usuario en Tareas y Subtareas:
