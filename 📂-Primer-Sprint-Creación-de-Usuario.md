@@ -8,19 +8,25 @@ Desarrollar las funcionalidades para el registro de nuevos usuarios y su acceso 
 1. Revisión de las Historias de Usuario (HU):
 Se revisaron las Historias de Usuario asignadas al Sprint 1 para evaluar su viabilidad dentro del tiempo disponible. Se realizaron ajustes y clarificaciones para asegurar que todas las HU sean alcanzables en el sprint.
 
+### Historias de Usuario Revisadas
+
+1. `HU_1.Crear una Cuenta`
+
+2. `HU_4.Ver a Todos los Usuarios`
+
+3. `HU_2.Crear un Inicio de Seccion`
+
+
 2. Desglose de Historias de Usuario en Tareas y Subtareas:
 Cada HU fue desglosada en tareas más pequeñas y manejables, lo que permitirá una mejor organización y seguimiento del progreso.
 Revisión de la Integración de Herramientas (Visual Studio Code, Jira y GitHub):
 Se verificó que las integraciones entre Jira, GitHub y Visual Studio Code estén funcionando correctamente. Esto facilita la gestión de tareas, control de versiones y edición del código dentro del mismo entorno de trabajo.
 
 
->Las HU de usuario que fueron revisadas Y obteniendo su subtareafueron las siguientes 
+### Historias de Usuario Con sus Sub_Tareas ya desglosadas 
 
-`HU_1.Crear una Cuenta`
-`HU_4.Ver a Todos los Usuarios`
-'HU_2.Crear un Inicio de Seccion'
-
-
+Haga click para descargar el archivo de proyecto libre del Primer sprint
+[Descargar Proyecto Sprint 1 poner link de drive](https://github.com)
 
 
 ***
