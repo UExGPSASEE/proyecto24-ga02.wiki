@@ -15,6 +15,7 @@ Se verificó que las integraciones entre Jira, GitHub y Visual Studio Code esté
 
 
 >Las HU de usuario que fueron revisadas Y obteniendo su subtareafueron las siguientes 
+
 `HU_1.Crear una Cuenta`
 `HU_4.Ver a Todos los Usuarios`
 'HU_2.Crear un Inicio de Seccion'
