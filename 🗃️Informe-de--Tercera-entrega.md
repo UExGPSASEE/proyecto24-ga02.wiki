@@ -2,7 +2,7 @@
 
 ***
 
-## Gestión de Configuración, Integración Continua y Flujo de Trabajo Ágil con GIT, Jira, GitHub y Visual Studio Code
+## 👨🏼‍💻Gestión de Configuración, Integración Continua y Flujo de Trabajo Ágil con GIT, Jira, GitHub y Visual Studio Code
 
 Este informe describe cómo gestionar la configuración, integrar herramientas de control de versiones distribuidas como GIT y emplear una herramienta de integración continua en el desarrollo de un proyecto utilizando la metodología Scrum. También se detalla cómo estas herramientas se integran con el entorno de desarrollo integrado (IDE) Visual Studio Code, optimizando el flujo de trabajo.
 
@@ -81,8 +81,59 @@ En las Sprint Retrospectives, se revisó si el tiempo estimado para las tareas f
 
 2. GitHub Control de Versiones:
 
+
 * El repositorio de GitHub está enlazado con Jira, permitiendo que:
 * Los cambios en el código se registren en la plataforma de gestión de tareas.
 * Cada tarea en Jira refleje el estado del código correspondiente.
 * Integración con Visual Studio Code:
 * Visual Studio Code, mediante la extensión de GitHub, permite gestionar los repositorios y ramas directamente desde el IDE.
+
+3. GitHub Actions:
+
+* Cada repositorio incluye configuraciones de GitHub Actions para integrar pruebas automatizadas como parte del flujo de trabajo.
+* Por cada push realizado al repositorio:
+* Se ejecutan automáticamente pruebas predefinidas para validar la funcionalidad y estabilidad del código.
+* Los resultados de las pruebas se registran en el historial del repositorio, brindando retroalimentación inmediata sobre el estado del desarrollo.
+
+***
+
+### Flujo de Trabajo en Visual Studio Code
+
+
+1.Integración de Extensiones:
+Se utilizan las extensiones de:
+* Jira: Para sincronizar tareas y registrar tiempo.
+* GitHub: Para gestionar repositorios y realizar pull requests desde el IDE.
+
+2.Desarrollo de Tareas:
+* Se selecciona una tarea en Jira directamente desde Visual Studio Code.
+* Se crea una rama para dicha tarea o subtarea.
+* Se realiza el desarrollo necesario, seguido de pruebas locales.
+
+3.Confirmación de Cambios:
+* Se realiza un commit de los cambios, asegurando incluir un mensaje descriptivo vinculado a la tarea correspondiente en Jira.
+* El merge de ramas sigue el flujo previamente establecido.
+
+4.Seguimiento de Progreso:
+* Jira registra automáticamente los cambios realizados en el repositorio de GitHub, indicando qué tareas se completaron y en qué rama se desarrollaron. 
+
+
+***
+
+## 🧾Documentación de Los Sprints 
+
+
+## Primer Sprint 
+
+## Segundo Sprint 
+
+## Tercer Sprint 
+
+## Cuarto Sprint 
+
+
+***
+
+## 🤝Conclusión
+
+                          
