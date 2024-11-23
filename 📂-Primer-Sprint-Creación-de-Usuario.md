@@ -23,18 +23,27 @@ Revisión de la Integración de Herramientas (Visual Studio Code, Jira y GitHub)
 Se verificó que las integraciones entre Jira, GitHub y Visual Studio Code estén funcionando correctamente. Esto facilita la gestión de tareas, control de versiones y edición del código dentro del mismo entorno de trabajo.
 
 
-### Historias de Usuario Con sus Sub_Tareas ya desglosadas 
+#### Historias de Usuario Con sus Sub_Tareas ya desglosadas 
 
 Haga click para descargar el archivo de proyecto libre del Primer sprint
 [Descargar Proyecto Sprint 1 poner link de drive](https://github.com)
 
 
-***
+#### Imagen de sprint en Jira
 
+esta imagen fue tomada de las incidencias en jira por el motivo de que cuando se completa un sprint desaparece de producto backlog 
+<img width="331" alt="image" src="https://github.com/user-attachments/assets/78376c85-12ff-4537-817c-6f29d20948d0">
+
+
+
+
+***
 
 
 3. Modificación de Fechas en Jira:
 Se ajustaron las fechas de las tareas en Jira según la capacidad estimada para el sprint, asegurando que los plazos sean realistas y alineados con el esfuerzo disponible.
+
+
 
 
 
