@@ -13,6 +13,19 @@ Cada HU fue desglosada en tareas más pequeñas y manejables, lo que permitirá 
 Revisión de la Integración de Herramientas (Visual Studio Code, Jira y GitHub):
 Se verificó que las integraciones entre Jira, GitHub y Visual Studio Code estén funcionando correctamente. Esto facilita la gestión de tareas, control de versiones y edición del código dentro del mismo entorno de trabajo.
 
+
+>Las HU de usuario que fueron revisadas Y obteniendo su subtareafueron las siguientes 
+`HU_1.Crear una Cuenta`
+`HU_4.Ver a Todos los Usuarios`
+'HU_2.Crear un Inicio de Seccion'
+
+
+
+
+***
+
+
+
 3. Modificación de Fechas en Jira:
 Se ajustaron las fechas de las tareas en Jira según la capacidad estimada para el sprint, asegurando que los plazos sean realistas y alineados con el esfuerzo disponible.
 
