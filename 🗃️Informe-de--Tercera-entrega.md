@@ -47,22 +47,22 @@ En las Sprint Retrospectives, se revisó si el tiempo estimado para las tareas f
 
 1. Organización del Repositorio
 
- 1.Creación del Repositorio:
+ Creación del Repositorio:
  * Se inicia con un repositorio en GitHub dedicado a la API que corresponde a las Historias de Usuario de este sprint.
  * La rama principal (main) es creada inicialmente, pero permanece inactiva hasta el final del desarrollo.
 
- 2.Rama Develop:
+ Rama Develop:
  * Se crea una rama secundaria (develop) que centraliza los merges de todas las Historias de Usuario.
 
- 3.Ramas de Historias de Usuario:
+ Ramas de Historias de Usuario:
  * Cada Historia de Usuario tiene su propia rama que parte de la rama develop.
  * A su vez, estas ramas pueden tener sub-ramas para el desarrollo de sus subtare
 
 2. Flujo de Trabajo
 
-* Desarrollo de subtareas en ramas específicas.
-* Cada rama realiza un commit squash para consolidar los cambios antes del merge a su rama de Historia de Usuario.
-* Una vez completadas todas las subtareas, la rama de la Historia de Usuario se fusiona con la rama develop.
-* Cuando todas las Historias de Usuario están completas, se realiza un merge de develop hacia main, indicando que el desarrollo de la API ha finalizado.
+ * Desarrollo de subtareas en ramas específicas.
+ * Cada rama realiza un commit squash para consolidar los cambios antes del merge a su rama de Historia de Usuario.
+ * Una vez completadas todas las subtareas, la rama de la Historia de Usuario se fusiona con la rama develop.
+ * Cuando todas las Historias de Usuario están completas, se realiza un merge de develop hacia main, indicando que el desarrollo de la API     ha finalizado.
 
 
