@@ -8,7 +8,7 @@ Desarrollar las funcionalidades para el registro de nuevos usuarios y su acceso 
 1. Revisión de las Historias de Usuario (HU):
 Se revisaron las Historias de Usuario asignadas al Sprint 1 para evaluar su viabilidad dentro del tiempo disponible. Se realizaron ajustes y clarificaciones para asegurar que todas las HU sean alcanzables en el sprint.
 
-### Historias de Usuario Revisadas
+#### Historias de Usuario Revisadas
 
 *  `HU_1.Crear una Cuenta`
 
