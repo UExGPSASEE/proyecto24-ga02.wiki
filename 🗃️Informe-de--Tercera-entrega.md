@@ -32,7 +32,6 @@ Durante estas sesiones:
 4.Sprints Retrospective Y Review 
 
 * Revisión al finalizar cada Sprint
-
 Al finalizar cada Sprint, el equipo evaluó si se cumplieron los objetivos planteados. Se identificaron las metas alcanzadas completamente, parcialmente o no alcanzadas, y se analizaron las razones detrás de los resultados obtenidos.
 Sprint Review
 
