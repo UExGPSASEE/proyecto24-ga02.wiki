@@ -85,7 +85,7 @@ En cuanto al desarrollo de ramas, se creó una rama sub_tarea para trabajar en l
 ## 📁 Informes de jira
 
 
-### como Primer informe en todas las Sub_Tareas del Sprint 1 se añadieron registros de trabajo al momento de finalizar el trabajo
+### Como Primer informe en todas los Trabajos en Jira del Sprint 1 se añadieron registros de trabajo al momento de finalizar el trabajo
 algunos mas detallados que otros pero todos los trabajos de jira tiene sus registro 
 <img width="1111" alt="image" src="https://github.com/user-attachments/assets/3a927c76-35de-491a-8ad9-ad7028ddb121">
 <img width="1154" alt="image" src="https://github.com/user-attachments/assets/06e5548d-6b40-4546-a7c2-e8b3359059ca">
