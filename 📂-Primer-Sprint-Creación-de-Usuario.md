@@ -3,6 +3,8 @@
 
 Desarrollar las funcionalidades para el registro de nuevos usuarios y su acceso al sistema mediante un inicio de sesión seguro, con validación de datos, manejo de errores y persistencia en la base de datos.
 
+>[Acta de reunión del sprint 1 ](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/Actas-de-las-reuniones#--semana-7---4-de-noviembre-2024---8-de-noviembre-2024-)
+
 ## 🧾 Informe de Sprint Grooming 
 
 1. Revisión de las Historias de Usuario (HU):
@@ -73,14 +75,14 @@ Finalmente, estas dificultades fueron resueltas durante el proceso de desarrollo
 
 por otra parte en los nombramientos de los commits no tuvimos dificultad ninguna 
 
-#Sprint  Review 
+## 🔃 Sprint  Review y Sprint Retrospective 
+
+se revisaron los avances del Sprint 1, destacando la verificación de las subtareas en Jira, las estimaciones de tiempo y las pruebas realizadas en Postman para validar los endpoints. También se discutió la integración entre Jira y GitHub, así como el control de versiones en GitHub para evitar errores en producción. Durante la revisión, se decidió implementar una revisión de código obligatoria en GitHub antes de realizar merges a la rama principal, configurar GitHub para verificar automáticamente el código y continuar utilizando Postman para validar los endpoints. Además, se acordó crear documentación adicional para las tareas completadas y mantener reuniones de revisión de estado semanales para asegurar la alineación continua del equipo.
+
+En cuanto al desarrollo de ramas, se creó una rama sub_tarea para trabajar en las subtareas asociadas a las Historias de Usuario (HU). A pesar de que la HU de usuario fue eliminada después de una explicación detallada por parte del profesor, las HU fueron dejadas sin conflictos, aunque se requería investigar los commits en el repositorio. La discusión también permitió identificar áreas de mejora en el flujo de trabajo para futuros sprints, con el fin de optimizar la eficiencia y garantizar una mejor integración del código.
 
 
-#Sprint Restrospective 
-
-
-
-#Informe de jira
+#Informes de jira
 
 
 #
