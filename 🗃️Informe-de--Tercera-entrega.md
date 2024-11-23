@@ -21,7 +21,7 @@ Durante estas sesiones:
 
 * Se valida si las Historias de Usuario y sus subtareas son viables en tiempo y esfuerzo.
 * En caso de no ser posible completarlas adecuadamente, se reajusta el alcance del sprint eliminando o priorizando tareas.
-* Las decisiones se documentan en ProjectLibre para planificación previa.
+* Las decisiones y planificación del sprint se documentan en ProjectLibre para que luego se pase en jira.
 
 3. Revisión y Confirmación
 
