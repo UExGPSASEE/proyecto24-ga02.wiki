@@ -1,2 +1,43 @@
-Lo primero que se definió 
+# 👤 Gestión del Equipo GA02 en los Sprints
 
+***
+
+##Gestión de Configuración, Integración Continua y Flujo de Trabajo Ágil con GIT, Jira, GitHub y Visual Studio Code
+
+Este informe describe cómo gestionar la configuración, integrar herramientas de control de versiones distribuidas como GIT y emplear una herramienta de integración continua en el desarrollo de un proyecto utilizando la metodología Scrum. También se detalla cómo estas herramientas se integran con el entorno de desarrollo integrado (IDE) Visual Studio Code, optimizando el flujo de trabajo.
+
+El proyecto descrito fue desarrollado por un único integrante, Jesús Santiago Velasco, y sigue un proceso ágil estructurado, basado en la metodología Scrum.
+
+### Informe sobre la Implementación de la Metodología Scrum en la Gestión de Sprints
+ 
+1. Sesiones de Planning Grooming
+Durante estas sesiones:
+
+* Identificación de mejoras: Se analizan las revisiones del sprint (Sprint Reviews) anterior para detectar áreas de mejora.
+* Definición de Historias de Usuario (HU): Se detalla completamente cada Historia de Usuario, dividiéndola en subtareas específicas.
+* Evaluación de viabilidad: Se identifican los elementos posibles de realizar durante el sprint, considerando los recursos disponibles.
+
+2. Sprint Planning
+
+* Se valida si las Historias de Usuario y sus subtareas son viables en tiempo y esfuerzo.
+* En caso de no ser posible completarlas adecuadamente, se reajusta el alcance del sprint eliminando o priorizando tareas.
+* Las decisiones se documentan en ProjectLibre para planificación previa.
+
+3. Revisión y Confirmación
+
+* Las tareas planificadas son revisadas por el equipo (en este caso, un único integrante).
+* Se realizan las correcciones necesarias antes de trasladarlas al sistema de seguimiento de tareas en Jira.
+* Cada Historia de Usuario se asigna con subtareas específicas y responsables.
+
+4.Sprints Retrospective Y Review 
+
+* Revisión al finalizar cada Sprint
+
+Al finalizar cada Sprint, el equipo evaluó si se cumplieron los objetivos planteados. Se identificaron las metas alcanzadas completamente, parcialmente o no alcanzadas, y se analizaron las razones detrás de los resultados obtenidos.
+Sprint Review
+
+* Durante los Sprint Reviews
+se detallaron los aspectos que no funcionaron correctamente en el Sprint. El equipo discutió posibles soluciones y estrategias para evitar problemas similares en los siguientes Sprints. Además, se presentaron los entregables a los interesados para recibir su retroalimentación y ajustar el rumbo del proyecto si fuera necesario.
+
+* Sprint Retrospective
+En las Sprint Retrospectives, se revisó si el tiempo estimado para las tareas fue adecuado. Esto permitió ajustar las estimaciones para futuros Sprints, mejorando la precisión y optimizando la planificación. También se reflexionó sobre las dinámicas del equipo y las herramientas utilizadas, buscando formas de mejorar la colaboración y la eficiencia.
