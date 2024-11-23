@@ -4,7 +4,7 @@
 
 ## 👨🏼‍💻 Gestión de Configuración, Integración Continua y Flujo de Trabajo Ágil con GIT, Jira, GitHub y Visual Studio Code
 
-Este informe describe cómo gestionar la configuración, integrar herramientas de control de versiones distribuidas como GIT y emplear una herramienta de integración continua en el desarrollo de un proyecto utilizando la metodología Scrum. También se detalla cómo estas herramientas se integran con el entorno de desarrollo integrado (IDE) Visual Studio Code, optimizando el flujo de trabajo.
+Este informe describe cómo se gestiono la configuración, integración de las  herramientas de control de versiones distribuidas como GIT y emplear una herramienta de integración continua en el desarrollo de un proyecto utilizando la metodología Scrum. También se detalla cómo estas herramientas se integran con el entorno de desarrollo integrado (IDE) Visual Studio Code, optimizando el flujo de trabajo.
 
 El proyecto descrito fue desarrollado por un único integrante, Jesús Santiago Velasco, y sigue un proceso ágil estructurado, basado en la metodología Scrum.
 
