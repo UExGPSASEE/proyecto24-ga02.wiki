@@ -69,21 +69,20 @@ En las Sprint Retrospectives, se revisó si el tiempo estimado para las tareas f
 
 ### Uso de Herramientas de Integración Continua
 
+1. Jira Seguimiento de Tareas:
 
-1. Jira
-* Seguimiento de Tareas:
-`* Se integra Jira con el IDE Visual Studio Code mediante su extensión oficial.`
-`* Esta integración permite:`
-`* Acceder a las tareas del sprint directamente desde el entorno de desarrollo.`
-`* Iniciar y finalizar tareas sin necesidad de abrir Jira por separado.`
-`* Registrar el tiempo invertido en cada tarea.`
-`* Relación con GIT:`
-`* Cada commit realizado en el código se vincula automáticamente con su respectiva tarea en Jira, asegurando trazabilidad`.
-2. GitHub
-Control de Versiones:
-El repositorio de GitHub está enlazado con Jira, permitiendo que:
-Los cambios en el código se registren en la plataforma de gestión de tareas.
-Cada tarea en Jira refleje el estado del código correspondiente.
-Integración con Visual Studio Code:
-Visual Studio Code, mediante la extensión de GitHub, permite gestionar los repositorios y ramas directamente desde el IDE.
+* Se integra Jira con el IDE Visual Studio Code mediante su extensión oficial.
+* Esta integración permite:
+* Acceder a las tareas del sprint directamente desde el entorno de desarrollo.
+* Iniciar y finalizar tareas sin necesidad de abrir Jira por separado.
+* Registrar el tiempo invertido en cada tarea.
+* Relación con GIT:
+* Cada commit realizado en el código se vincula automáticamente con su respectiva tarea en Jira, asegurando trazabilidad.
 
+2. GitHub Control de Versiones:
+
+* El repositorio de GitHub está enlazado con Jira, permitiendo que:
+* Los cambios en el código se registren en la plataforma de gestión de tareas.
+* Cada tarea en Jira refleje el estado del código correspondiente.
+* Integración con Visual Studio Code:
+* Visual Studio Code, mediante la extensión de GitHub, permite gestionar los repositorios y ramas directamente desde el IDE.
