@@ -31,7 +31,6 @@ Cada Historia de Usuario fue dividida en tareas y subtareas específicas dentro 
 
 ***
 
-## 📆 Sprint Planning 
 
 ## 📆 Sprint Planning 
 
