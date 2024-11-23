@@ -57,6 +57,9 @@ Haga click para descargar el archivo de proyecto libre del Primer sprint
 
 ## ⚙️Desarrollo en GitHub : Gestión de Ramas, Complicaciones y Soluciones (GIT) 
 
+El desarrollaron  de estas HU  se realizaron en el repositorio [UExGPSASEE-proyecto24-ga02-Contenidos](https://github.com/UExGPSASEE/UExGPSASEE-proyecto24-ga02-Contenidos) 
+
+
 En este sprint, se aplicaron los aprendizajes de los sprints anteriores, pero surgió un inconveniente relacionado con los merges. Se generaron conflictos debido a que las ramas locales de las subtareas de una Historia de Usuario se crearon antes de que la rama de la HU realizara su merge a develop. Aunque esto fue un error puntual, provocó algunos problemas que, afortunadamente, se resolvieron sin afectar a otras ramas.
 
 Además, se realizó un commit directamente en la rama develop para actualizar el archivo README, lo cual podría no ser ideal. Aunque no es incorrecto realizar varios commits en la rama develop, lo más apropiado habría sido crear una rama específica para este cambio. Estos problemas fueron identificados y solucionados, asegurando la continuidad y estabilidad del proyecto.
