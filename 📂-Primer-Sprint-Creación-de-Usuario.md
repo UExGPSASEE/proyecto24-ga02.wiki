@@ -86,9 +86,10 @@ En cuanto al desarrollo de ramas, se creó una rama sub_tarea para trabajar en l
 
 
 ### como Primer informe en todas las Sub_Tareas del Sprint 1 se añadieron registros de trabajo al momento de finalizar el trabajo
+algunos mas detallados que otros pero todos los trabajos de jira tiene sus registro 
+<img width="1111" alt="image" src="https://github.com/user-attachments/assets/3a927c76-35de-491a-8ad9-ad7028ddb121">
+<img width="1154" alt="image" src="https://github.com/user-attachments/assets/06e5548d-6b40-4546-a7c2-e8b3359059ca">
 
-https://github.com/UExGPSASEE/proyecto24-ga02/wiki/Actas-de-las-reuniones#--semana-7---4-de-noviembre-2024---8-de-noviembre-2024-
-https://github.com/UExGPSASEE/proyecto24-ga02/wiki/Actas-de-las-reuniones#--semana-7---4-de-noviembre-2024---8-de-noviembre-2024-
 
 ### 📊 Graficas
 
