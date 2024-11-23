@@ -30,9 +30,6 @@ Se ajustaron las ramas del repositorio para una mejor organización del flujo de
 
 ***
 
-## 📆 Sprint Planning 
-
-
 
 ## 📆 Sprint Planning 
 
