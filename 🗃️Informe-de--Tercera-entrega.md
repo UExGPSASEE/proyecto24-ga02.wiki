@@ -40,3 +40,23 @@ se detallaron los aspectos que no funcionaron correctamente en el Sprint. El equ
 
 * Sprint Retrospective
 En las Sprint Retrospectives, se revisó si el tiempo estimado para las tareas fue adecuado. Esto permitió ajustar las estimaciones para futuros Sprints, mejorando la precisión y optimizando la planificación. También se reflexionó sobre las dinámicas del equipo y las herramientas utilizadas, buscando formas de mejorar la colaboración y la eficiencia.
+
+***
+
+### Gestión del Desarrollo con GIT
+
+1. Organización del Repositorio
+
+|1.Creación del Repositorio:
+|* Se inicia con un repositorio en GitHub dedicado a la API que corresponde a las Historias de Usuario de este sprint.
+|* La rama principal (main) es creada inicialmente, pero permanece inactiva hasta el final del desarrollo.
+
+|2.Rama Develop:
+|* Se crea una rama secundaria (develop) que centraliza los merges de todas las Historias de Usuario.
+
+|3.Ramas de Historias de Usuario:
+|* Cada Historia de Usuario tiene su propia rama que parte de la rama develop.
+|* A su vez, estas ramas pueden tener sub-ramas para el desarrollo de sus subtare
+
+
+
