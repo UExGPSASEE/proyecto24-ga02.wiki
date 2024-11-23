@@ -12,7 +12,7 @@ Se revisaron las Historias de Usuario asignadas al Sprint 2 para evaluar su viab
 
 #### Historias de Usuario Revisadas
 
-*  `HU3_.Eliminar Cuenta
+*  `HU3_.Eliminar Cuenta`
 
 *  `HU_5.Cambio de Perfiles`
 
@@ -61,3 +61,95 @@ Haga click para descargar el archivo de proyecto libre del Primer sprint
 ***
 
 ## ⚙️Desarrollo en GitHub : Gestión de Ramas, Complicaciones y Soluciones (GIT) 
+
+El desarrollaron  de estas HU  se realizaron en el repositorio [UExGPSASEE-proyecto24-ga02-Usuarios](https://github.com/UExGPSASEE/UExGPSASEE-proyecto24-ga02-Usuarios) 
+
+
+
+En este sprint, logramos resolver el problema de las ramas sub_tareas y los conflictos con los merges en develop que enfrentamos en el Sprint 1. Sin embargo, surgió un nuevo desafío relacionado con la gestión de ramas simultáneas. Aunque realizar merges desde develop ayudaba a evitar conflictos, el proceso se volvió confuso y complicado, generando una gran carga mental. En algunos casos, los merges resultaron confusos y provocaron errores menores.
+
+Un error específico que enfrenté fue no crear ramas separadas para ciertas subtareas rápidas de las HU. En lugar de hacerlo, realizaba commits directamente en la rama principal y luego aplicaba un squash para consolidarlos. Reconozco que esto no es la mejor práctica, ya que otro merge podría haber desordenado los commits, perdiendo el seguimiento del trabajo. Decidí dejar este error en el repositorio como un recordatorio de que incluso los errores tienen valor, ya que reflejan un proceso realista donde la perfección no siempre es alcanzable
+
+img de las ramas de este sprint : 
+
+<img width="1017" alt="image" src="https://github.com/user-attachments/assets/531891ba-982f-41d3-a8ba-ba0a9788d8c1">
+
+
+Finalmente, estas dificultades fueron resueltas durante el proceso de desarrollo
+
+por otra parte en los nombramientos de los commits no tuvimos dificultad ninguna 
+
+## 🔃 Sprint  Review y Sprint Retrospective 
+
+Durante la revisión del Sprint 2, se evaluaron los avances alcanzados en comparación con los objetivos establecidos. La revisión reveló que, aunque la mayoría de las tareas fueron completadas exitosamente, surgieron algunos bloqueos que requirieron estrategias específicas para su resolución. Se realizó una actualización detallada en Jira para reflejar el estado actual de las tareas, y se verificó el funcionamiento de las GitHub Actions implementadas, lo cual confirmó su efectividad en la automatización del flujo de trabajo. Asimismo, se ajustaron y optimizaron las ramas en GitHub para facilitar el desarrollo colaborativo y minimizar errores durante los merges.
+
+En la retrospectiva, se identificaron áreas de mejora clave, como la necesidad de realizar una planificación más detallada para futuras tareas y sprints. Se tomó la decisión de mantener el flujo de trabajo ajustado en GitHub, establecer revisiones semanales para optimizar el uso de Jira y realizar ajustes menores en GitHub Actions basados en pruebas realizadas. Además, se concluyó que será necesario organizar reuniones adicionales de seguimiento para garantizar el cierre efectivo de los próximos sprints y mejorar la eficiencia en la gestión de tareas.
+
+
+## 📁 Informes de jira
+
+
+### Como Primer informe en todas los Trabajos en Jira del Sprint 2 se añadieron registros de trabajo al momento de finalizar el trabajo
+algunos mas detallados que otros pero todos los trabajos de jira tiene sus registro 
+
+<img width="1447" alt="image" src="https://github.com/user-attachments/assets/070a81d7-a222-49a2-b83b-5ded1ed5b46e">
+<img width="1122" alt="image" src="https://github.com/user-attachments/assets/a69c85b9-8483-4467-9960-f86165092ca5">
+
+
+### 📊 Graficas
+
+A continuación, se presenta una serie de diagramas generados a partir de JIRA, que ilustran el progreso del equipo a través del primer sprint. Estos informes permiten analizar aspectos clave como la velocidad del equipo, el trabajo completado y el trabajo pendiente, proporcionando una visión clara del desempeño y la gestión del proyect
+
+
+#### Informe de Velocidad:
+
+El Informe de Velocidad muestra la capacidad del equipo para completar trabajo durante el sprint 2 , representando el promedio de las estimaciones totales completadas en cada iteración.
+
+<img width="1411" alt="image" src="https://github.com/user-attachments/assets/05e681a0-728e-4d2f-9df9-876d46dfe809">
+
+Leyenda:
+* 🔘 Confirmado (Barra gris): Representa la estimación total de trabajo planeado al inicio del Sprint.
+* 🟢 Completado (Barra verde): Refleja el trabajo efectivamente realizado al final del Sprint.
+
+Análisis del Diagrama:
+
+Este informe muestra el tiempo de trabajo dedicado al sprint y como se sale fuera de la estimación inicial 
+
+
+
+***
+
+#### Informe de Trabajo Completado:
+
+El Informe de Trabajo Completado refleja cómo el equipo ha gestionado las tareas durante el sprint 2 , permitiendo evaluar el alcance del trabajo realizado en comparación con la planificación inicial.
+
+Informe de Trabajo Completado - Sprint 2
+
+<img width="1456" alt="image" src="https://github.com/user-attachments/assets/4c77c1e1-6dd2-4cd2-b378-a321e3210bd2">
+
+Leyenda:
+* 🟢 Línea verde (Trabajo completado): Representa las horas de trabajo realizadas.
+* 🔘 Línea gris (Directriz): Indica el ritmo ideal de evolución del Sprint.
+* 🔴 Línea roja (Alcance del trabajo): Muestra las horas de trabajo planificadas inicialmente.
+
+
+#### Informe de Trabajo Pendiente:
+
+El Informe de Trabajo Pendiente permite analizar cuánto trabajo queda por completar durante el sprint 2 . Este informe es útil para identificar cuellos de botella y evaluar la probabilidad de finalizar las tareas a tiempo.
+
+Informe de Trabajo Pendiente - Sprint 2
+
+<img width="1430" alt="image" src="https://github.com/user-attachments/assets/7ada9dca-b45e-44a8-bbbd-75c21bfbfb85">
+
+***
+Leyenda:
+* 🔴 Línea roja (Trabajo restante): Representa la cantidad de trabajo que queda por realizar.
+* 🔘 Línea gris (Línea de guía): Indica el ritmo ideal hacia la finalización del Sprin
+
+Análisis del Diagrama:
+
+El progreso del equipo en el Sprint refleja una reducción constante del trabajo pendiente. En la mayoría de los casos este diagrama es un espejo al diagrama de Trabajo Completado, debido a que a medida que se completa una tarea, el tiempo de esta es imputada y se marca como completada, reduciendo la cantidad de trabajo pendiente.
+
+
+
+
