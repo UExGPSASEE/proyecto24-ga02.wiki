@@ -47,6 +47,7 @@ En las Sprint Retrospectives, se revisó si el tiempo estimado para las tareas f
 
 1. Organización del Repositorio
 
+***
  1.Creación del Repositorio:
  * Se inicia con un repositorio en GitHub dedicado a la API que corresponde a las Historias de Usuario de este sprint.
  * La rama principal (main) es creada inicialmente, pero permanece inactiva hasta el final del desarrollo.
