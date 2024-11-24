@@ -97,7 +97,7 @@ A continuación, se presenta una serie de diagramas generados a partir de JIRA, 
 
 El Informe de Velocidad muestra la capacidad del equipo para completar trabajo durante el sprint 3 , representando el promedio de las estimaciones totales completadas en cada iteración.
 
-<img width="1411" alt="image" src="https://github.com/user-attachments/assets/05e681a0-728e-4d2f-9df9-876d46dfe809">
+<img width="1431" alt="image" src="https://github.com/user-attachments/assets/038afa77-68f6-448e-8cc0-f2333c5b71bd">
 
 Leyenda:
 * 🔘 Confirmado (Barra gris): Representa la estimación total de trabajo planeado al inicio del Sprint.
