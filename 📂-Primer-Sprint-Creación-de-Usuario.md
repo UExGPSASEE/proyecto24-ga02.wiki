@@ -40,7 +40,7 @@ En la Sprint Planning, el equipo reviso el Product Backlog y selecciona las hist
 #### Realización de la Planificación en Proyect Libre
 
 Haga click para descargar el archivo de proyecto libre del Primer sprint
-[Descargar Proyecto Sprint 1 poner link de drive](https://drive.google.com/file/d/114Lcirr6HuIfLjoZ7z1uNl-8NolnCP7X/view?usp=sharing)
+[Descargar Proyecto Sprint 1 link de drive](https://drive.google.com/file/d/114Lcirr6HuIfLjoZ7z1uNl-8NolnCP7X/view?usp=sharing)
 
 img:
 
