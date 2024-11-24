@@ -3,6 +3,7 @@
 
 Hacer que los usuarios puedan ver todos los contenidos disponibles, buscar lo que quieren por género o palabras clave, y disfrutar del contenido de forma sencilla
 
+
 >[Acta de reunión del sprint 4 ](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/Actas-de-las-reuniones#--semana-9--18-de-noviembre-2024---22-de-noviembre-2024-)
 
 ## 🧾 Informe de Sprint Grooming 
