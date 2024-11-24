@@ -148,7 +148,16 @@ Se utilizan las extensiones de:
 
 ## 📊 Informes generales de los sprints en jira 
 
+### Diagrama de flujo acumulado
+
+Qué es
+Muestra los estados de las incidencias con el tiempo. Esto te ayuda a identificar cuellos de botella potenciales que tienen que investigarse.
+
+<img width="1451" alt="image" src="https://github.com/user-attachments/assets/2f6ab9ff-d4b5-4ef7-81e6-dec9fed2806d">
+
 
 ## 🤝 Conclusión
 
-                          
+La realización de esta práctica de desarrollo me permitió comprender profundamente el flujo de trabajo del modelo Scrum y su enfoque en la gestión de sprints. Aunque considero que es un modelo ágil y eficiente para el desarrollo de software, también me ayudó a reflexionar sobre algunas de sus limitaciones cuando no se aplica correctamente. Por ejemplo, puedo entender por qué ciertos problemas actuales en software, como videojuegos lanzados con errores graves en el código (por ejemplo, Cyberpunk 2077 en su estreno), o aplicaciones móviles con fallos recurrentes, pueden estar relacionados con el ritmo acelerado de desarrollo en modelos ágiles. Aunque estos modelos permiten entregar productos rápidamente, a veces lo hacen a costa de la calidad y refinamiento necesarios. Esto no significa que el modelo sea defectuoso, sino que la falta de tiempo para corregir errores o pulir detalles puede ser un desafío cuando se prioriza la velocidad de entrega sobre la perfección.
+
+Además, esta práctica reforzó una lección clave: la mejor manera de aprender es "aprender en el camino". Al combinar teoría y práctica simultáneamente, logré interiorizar conceptos de manera más efectiva que en métodos tradicionales de enseñanza, donde primero se imparte la teoría y luego se aplica, lo cual considero un enfoque más anticuado. Me permitió experimentar los problemas reales que surgen durante el desarrollo, algo que las lecciones teóricas no siempre pueden transmitir. Esta experiencia no solo mejoró mi entendimiento técnico, sino también mi habilidad para adaptarme y resolver problemas de manera proactiva. Estoy agradecido por esta oportunidad y creo firmemente que este tipo de aprendizaje práctico tiene un impacto mucho mayor en el desarrollo profesional. ¡
