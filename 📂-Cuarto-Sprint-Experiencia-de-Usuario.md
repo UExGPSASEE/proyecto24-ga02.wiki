@@ -34,9 +34,11 @@ En la Sprint Planning, el equipo reviso el Product Backlog y selecciona las hist
 
 #### Realización de la Planificación en Proyect Libre
 
-Haga click para descargar el archivo de proyecto libre del Primer sprint
-[Descargar Proyecto Sprint 4  poner link de drive](https://github.com)
+Haga click para descargar el archivo de proyecto libre del sprint
+[Descargar Proyecto Sprint 4  link de drive](https://drive.google.com/file/d/12TqEUXUEZMXrwYPklxpqKtl5OXRLL-5H/view?usp=sharing)
 
+img 
+![image](https://github.com/user-attachments/assets/3cfb93ec-2a38-449d-b91c-e744c6985664)
 
 
 #### Imagen de sprint en Jira
