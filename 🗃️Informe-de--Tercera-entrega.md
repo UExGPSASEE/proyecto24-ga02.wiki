@@ -95,6 +95,16 @@ En las Sprint Retrospectives, se revisó si el tiempo estimado para las tareas f
 * Se ejecutan automáticamente pruebas predefinidas para validar la funcionalidad y estabilidad del código.
 * Los resultados de las pruebas se registran en el historial del repositorio, brindando retroalimentación inmediata sobre el estado del desarrollo.
 
+`Imagenes que en todos los repositorio se realiza Un test cada vez que se hacia push `
+
+<img width="1703" alt="image" src="https://github.com/user-attachments/assets/fd821905-aa8a-44cf-b9c8-b97109c4d4bb">
+
+<img width="1667" alt="image" src="https://github.com/user-attachments/assets/734f2ece-37f6-4a52-a1ef-d9275ed19384">
+
+<img width="1704" alt="image" src="https://github.com/user-attachments/assets/d322d569-2679-4eb0-a571-93288195b8f4">
+
+<img width="1710" alt="image" src="https://github.com/user-attachments/assets/5a6ed064-d78f-4660-8833-bb64e4069962">
+
 ***
 
 ### 🔃Flujo de Trabajo en Visual Studio Code
@@ -122,17 +132,22 @@ Se utilizan las extensiones de:
 
 ## 🗂️ Documentación de Los Sprints 
 
+>Presione para que Lo lleve ala documentación de cada sprint 
 
-### 1️⃣ Primer Sprint 
+### [1️⃣ Primer Sprint ](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/📂-Primer-Sprint-Creación-de-Usuario)
 
-### 2️⃣ Segundo Sprint 
+### [2️⃣ Segundo Sprint ](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/📂-Segundo-Sprint-Funcionalidad-de-Gestion)
 
-### 3️⃣ Tercer Sprint 
+### [3️⃣ Tercer Sprint ](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/📂-Tercer-Sprint-Pagos-e-Contenido)
 
-### 4️⃣ Cuarto Sprint 
+### [4️⃣ Cuarto Sprint ](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/📂-Cuarto-Sprint-Experiencia-de-Usuario)
 
 
 ***
+
+
+## 📊 Informes generales de los sprints en jira 
+
 
 ## 🤝 Conclusión
 
