@@ -59,6 +59,7 @@ Agregamos  este archivo en la raíz de cada repositorio con el siguiente conteni
 sonar.projectKey=your_project_key
 sonar.organization=your_organization_key 
 
+```
 
 ### ⚙️ Configuración de GitHub Actions en Cada repositorio Forkeados
 
@@ -90,8 +91,24 @@ jobs:
 
 El SONAR_TOKEN se creó en "Settings" de los repositorios forkeados como un repositorio secret.
 
-## Imagenes de la configuración finalizada
+### Imágenes de la configuración finalizada
 
 <img width="1344" alt="image" src="https://github.com/user-attachments/assets/aa72dd4b-a5a0-4d5b-a7d1-e3c7933d3f4f" />
+
+
+### 📈 Link de la organización "Proyecto". de SonarCloud : 
+
+[SonarCloud organización GA02] (https://sonarcloud.io/organizations/ga02/projects?view=leak) 
+
+
+## Identificación  de Incidencias  y creación de Sprint 
+
+
+ 
+
+
+
+
+
 
 
