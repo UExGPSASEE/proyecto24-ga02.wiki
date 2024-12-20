@@ -86,10 +86,11 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # Needed to get PR information, if any
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}.  
 
+```
 
 El SONAR_TOKEN se creó en "Settings" de los repositorios forkeados como un repositorio secret.
 
-## Imagenes de la configuración realizada 
+## Imagenes de la configuración finalizada
 
 <img width="1344" alt="image" src="https://github.com/user-attachments/assets/aa72dd4b-a5a0-4d5b-a7d1-e3c7933d3f4f" />
 
