@@ -40,7 +40,7 @@ A continuación, se presentan las URLs de los forks realizados en repositorios p
 ## 🔗 Configuración de SonarCloud
 
 
-### Creación de Proyectos en SonarCloud  
+### 📑 Creación de Proyectos en SonarCloud  
 
 * Accedi a [SonarCloud](https://sonarcloud.io/).
 
@@ -51,10 +51,46 @@ A continuación, se presentan las URLs de los forks realizados en repositorios p
 * Seleccionamos  Analyze projects y vinculamos con los  repositorio forkeado.
 
 
-### Archivo sonar-project.properties
+### 📁 Archivo sonar-project.properties
 
 Agregamos  este archivo en la raíz de cada repositorio con el siguiente contenido:
 
 ```bash
 sonar.projectKey=your_project_key
-sonar.organization=your_organization_key ```
+sonar.organization=your_organization_key 
+
+
+### ⚙️ Configuración de GitHub Actions en Cada repositorio Forkeados
+
+Creamos  un archivo de workflow .github/workflows/sonarcloud.yml con el siguiente contenido : 
+
+```bash
+name: Build o sonar
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    types: [opened, synchronize, reopened]
+jobs:
+  sonarqube:
+    name: SonarQube
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # Shallow clones should be disabled for a better relevancy of analysis
+      - name: SonarQube Scan
+        uses: SonarSource/sonarqube-scan-action@v4
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # Needed to get PR information, if any
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}.  
+
+
+El SONAR_TOKEN se creó en "Settings" de los repositorios forkeados como un repositorio secret.
+
+## Imagenes de la configuración realizada 
+
+<img width="1344" alt="image" src="https://github.com/user-attachments/assets/aa72dd4b-a5a0-4d5b-a7d1-e3c7933d3f4f" />
+
+
