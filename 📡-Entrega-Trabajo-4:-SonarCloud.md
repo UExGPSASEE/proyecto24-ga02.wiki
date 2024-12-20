@@ -98,7 +98,7 @@ El SONAR_TOKEN se creó en "Settings" de los repositorios forkeados como un repo
 
 ### 📈 Link de la organización "Proyecto". de SonarCloud : 
 
-[SonarCloud organización GA02] (https://sonarcloud.io/organizations/ga02/projects?view=leak) 
+[SonarCloud organización GA02](https://sonarcloud.io/organizations/ga02/projects?view=leak) 
 
 
 ## 🎯 Identificación  de Incidencias 
@@ -126,7 +126,7 @@ En esta sección se presenta el proceso seguido para la selección de las incide
 
 Luego, para determinar cuáles de esas incidencias resolver, seleccionamos las 4 más relevantes en función de su prioridad, que fue determinada utilizando las métricas proporcionadas por SonarCloud.
 
-1. Análisis del repositorio  UExGPSASEE-proyecto24-ga02-Contenidos
+1. 1️⃣Análisis del repositorio  UExGPSASEE-proyecto24-ga02-Contenidos
 
 <img width="442" alt="image" src="https://github.com/user-attachments/assets/2984dcf4-b838-452b-a8b8-c8437ddcbd7e" />
 
@@ -140,7 +140,48 @@ Incidencias a Corregir
 Para resolver estas incidencias, creamos una nueva rama llamada refactor/sonarcloud. En esta rama realizaremos las correcciones necesarias y verificaremos los cambios realizados. Una vez confirmados los ajustes, procederemos a hacer un merge con la rama main, asegurándonos de mantener un control adecuado de versiones y de que los cambios se integren correctamente en la versión principal del proyecto.
 
 
-2. Análisis del repositorio  UExGPSASEE-proyecto24-ga02-Usuarios
+2. 2️⃣Análisis del repositorio  UExGPSASEE-proyecto24-ga02-Usuarios
+
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/7b06ee8a-e1d9-42fa-91cf-d5848c735ff4" />
+
+Este paso inicial nos permitió visualizar el estado general de las incidencias y tomar decisiones basadas en la información priorizada de SonarCloud
+
+Incidencias a Corregir
+
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/03109f89-684b-4967-8ef2-01bf9e7b4bf5" />
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/579285ff-2357-4427-ab0e-34642dc48c56" />
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/10e8ba37-d589-4b82-9b5b-d3e935d7760f" />
+
+Para resolver estas incidencias, creamos una nueva rama llamada refactor/sonarcloud. En esta rama realizaremos las correcciones necesarias y verificaremos los cambios realizados. Una vez confirmados los ajustes, procederemos a hacer un merge con la rama main, asegurándonos de mantener un control adecuado de versiones y de que los cambios se integren correctamente en la versión principal del proyecto.
+
+3. 3️⃣Análisis del repositorio  UExGPSASEE-proyecto24-ga02-Vistas
+
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/10931170-d739-4efc-ac6d-ae396981db71" />
+
+Este paso inicial nos permitió visualizar el estado general de las incidencias y tomar decisiones basadas en la información priorizada de SonarCloud
+
+Incidencias a Corregir
+
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/bec330d6-d220-4f6a-b49e-8b4c2f7004e8" />
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/0f48157b-aae2-4a5d-ad33-d9c4ca637350" />
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/3f7f2820-6365-4dcf-bd77-2db1189feba6" />
 
 
+Para resolver estas incidencias, creamos una nueva rama llamada refactor/sonarcloud. En esta rama realizaremos las correcciones necesarias y verificaremos los cambios realizados. Una vez confirmados los ajustes, procederemos a hacer un merge con la rama main, asegurándonos de mantener un control adecuado de versiones y de que los cambios se integren correctamente en la versión principal del proyecto.
+
+4. 4️⃣Análisis del repositorio  UExGPSASEE-proyecto24-ga02-App
+
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/799e0e94-6bfb-4e28-9eb3-bf5e1bae89bb" />
+
+Este paso inicial nos permitió visualizar el estado general de las incidencias y tomar decisiones basadas en la información priorizada de SonarCloud
+
+Incidencias a Corregir
+
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/13cb6b25-5067-4656-a40e-b33f4cc0921d" />
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/c6cab5e6-6277-4186-85c1-e2eecf9c169a" />
+
+Para resolver estas incidencias, creamos una nueva rama llamada refactor/sonarcloud. En esta rama realizaremos las correcciones necesarias y verificaremos los cambios realizados. Una vez confirmados los ajustes, procederemos a hacer un merge con la rama main, asegurándonos de mantener un control adecuado de versiones y de que los cambios se integren correctamente en la versión principal del proyecto.
+
+
+## 🔁 Configuración del Sprint 
 
