@@ -126,6 +126,8 @@ En esta sección se presenta el proceso seguido para la selección de las incide
 
 Luego, para determinar cuáles de esas incidencias resolver, seleccionamos las 4 más relevantes en función de su prioridad, que fue determinada utilizando las métricas proporcionadas por SonarCloud.
 
+***
+
 1. 1️⃣Análisis del repositorio  UExGPSASEE-proyecto24-ga02-Contenidos
 
 <img width="442" alt="image" src="https://github.com/user-attachments/assets/2984dcf4-b838-452b-a8b8-c8437ddcbd7e" />
@@ -139,6 +141,7 @@ Incidencias a Corregir
 
 Para resolver estas incidencias, creamos una nueva rama llamada refactor/sonarcloud. En esta rama realizaremos las correcciones necesarias y verificaremos los cambios realizados. Una vez confirmados los ajustes, procederemos a hacer un merge con la rama main, asegurándonos de mantener un control adecuado de versiones y de que los cambios se integren correctamente en la versión principal del proyecto.
 
+***
 
 2. 2️⃣Análisis del repositorio  UExGPSASEE-proyecto24-ga02-Usuarios
 
@@ -154,6 +157,8 @@ Incidencias a Corregir
 
 Para resolver estas incidencias, creamos una nueva rama llamada refactor/sonarcloud. En esta rama realizaremos las correcciones necesarias y verificaremos los cambios realizados. Una vez confirmados los ajustes, procederemos a hacer un merge con la rama main, asegurándonos de mantener un control adecuado de versiones y de que los cambios se integren correctamente en la versión principal del proyecto.
 
+***
+
 3. 3️⃣Análisis del repositorio  UExGPSASEE-proyecto24-ga02-Vistas
 
 <img width="442" alt="image" src="https://github.com/user-attachments/assets/10931170-d739-4efc-ac6d-ae396981db71" />
@@ -168,6 +173,8 @@ Incidencias a Corregir
 
 
 Para resolver estas incidencias, creamos una nueva rama llamada refactor/sonarcloud. En esta rama realizaremos las correcciones necesarias y verificaremos los cambios realizados. Una vez confirmados los ajustes, procederemos a hacer un merge con la rama main, asegurándonos de mantener un control adecuado de versiones y de que los cambios se integren correctamente en la versión principal del proyecto.
+
+***
 
 4. 4️⃣Análisis del repositorio  UExGPSASEE-proyecto24-ga02-App
 
@@ -185,3 +192,94 @@ Para resolver estas incidencias, creamos una nueva rama llamada refactor/sonarcl
 
 ## 🔁 Configuración del Sprint 
 
+Nos dirigimos ala paginación de wiki donde se configuró el sprint y como se definió 
+
+[Has Clik para ir al Sprint SonarCloud](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/📁-Quinto-Sprint-Sonar_Cloud)
+
+
+
+
+## 🤝 Reanálisis y Comparación
+
+
+### Ejecutar un Nuevo Análisis
+
+este análisis se realizo para ver la mejora de cada repositorio y esto es lo que nos dio. 
+
+***
+
+#### 1️⃣Análisis del repositorio  UExGPSASEE-proyecto24-ga02-Contenidos
+
+<img width="1357" alt="image" src="https://github.com/user-attachments/assets/3c3646fd-cce2-4027-ba6d-c5308e3cc545" />
+
+podemoslos observar que las incidencias se reducieron ademas que Sonar cloud nos proporciona una grafica de las incidencias resueltas
+
+#####  Grafica  de incidencias resueltas 
+
+<img width="1360" alt="image" src="https://github.com/user-attachments/assets/e804562c-05b1-45aa-bffd-d798e86fd8eb" />
+
+
+como podemos observar la grafica nos dise como el repositorio hubo un cambio e observamos la renuncion de incidencias de ser 13 a ser 8 en pocas palbras reducimos 3 incidencias 
+
+####  Grafica  de incidencias resueltas 
+
+<img width="1360" alt="image" src="https://github.com/user-attachments/assets/e804562c-05b1-45aa-bffd-d798e86fd8eb" />
+
+Como se puede apreciar en la gráfica, se refleja una mejora en el repositorio. El número de incidencias ha disminuido de 13 a 8, lo que representa una reducción de 5 incidencias. En resumen, hemos logrado reducir un 38% en el total de incidencias.
+
+***
+
+####  2️⃣Análisis del repositorio  UExGPSASEE-proyecto24-ga02-Usuarios
+
+<img width="1359" alt="image" src="https://github.com/user-attachments/assets/8c9f20a7-a58c-4416-bcdb-43edf7ef4200" />
+
+podemos observar que las incidencias se reducieron ademas que Sonar cloud nos proporciona una grafica de las incidencias resueltas , igual que provocamos un error nuevo en los cambios pero por temas de tiempo no se pude resolver igualmente se comprobó que no cause problemas al usuario 
+
+
+####  Grafica  de incidencias resueltas 
+
+<img width="1438" alt="image" src="https://github.com/user-attachments/assets/58801f9b-0f98-4fe1-ac11-6a7ac78f0adf" />
+
+
+Como se puede apreciar en la gráfica, se refleja una mejora en el repositorio. El número de incidencias ha disminuido de 18 a 14, lo que representa una reducción de 4 incidencias. En resumen, hemos logrado reducir un 22% en el total de incidencias.
+
+***
+
+
+
+#### 3️⃣Análisis del repositorio  UExGPSASEE-proyecto24-ga02-Vistas
+
+<img width="1388" alt="image" src="https://github.com/user-attachments/assets/d2389e3a-3d3d-4f98-bbb6-157cdad0adff" />
+
+
+podemos observar que las incidencias se reducieron ademas que Sonar cloud nos proporciona una grafica de las incidencias resueltas , igual que provocamos un error nuevo en los cambios pero por temas de tiempo no se pude resolver igualmente se comprobó que no cause problemas al usuario 
+
+
+####  Grafica  de incidencias resueltas 
+
+<img width="1400" alt="image" src="https://github.com/user-attachments/assets/1b403cd6-bfa8-4e0a-bb4e-7f9419ce46f3" />
+
+
+
+Como se puede apreciar en la gráfica, se refleja una mejora en el repositorio. El número de incidencias ha disminuido de 4 a 0, lo que representa una reducción de 4 incidencias. En resumen, hemos logrado reducir un 100% en el total de incidencias.
+
+Este progreso sugiere que el código de este repositorio está bien optimizado y libre de errores significativos, lo que es un indicio de que está listo para ser escalado correctamente. La reducción completa de incidencias demuestra un enfoque eficaz en la calidad del código, lo que garantiza un rendimiento estable y confiable a medida que el proyecto crece. Esto es fundamental para asegurar la sostenibilidad y facilidad de mantenimiento del repositorio en futuras fases de desarrollo.
+
+
+***
+
+
+#### 4️⃣Análisis del repositorio  UExGPSASEE-proyecto24-ga02-App
+
+
+
+<img width="1373" alt="image" src="https://github.com/user-attachments/assets/2af65112-c6a2-4b32-8bea-537ebadd62e5" />
+
+podemos observar que las incidencias se reducieron ademas que Sonar cloud nos proporciona una grafica de las incidencias resueltas
+
+
+####  Grafica  de incidencias resueltas 
+
+<img width="1354" alt="image" src="https://github.com/user-attachments/assets/cf614b59-4b22-48e6-a1a3-27e6ec015109" />
+
+Como se puede apreciar en la gráfica, se refleja una mejora en el repositorio. El número de incidencias ha disminuido de 74 a 69, lo que representa una reducción de 5 incidencias. En resumen, hemos logrado reducir un 6,76% en el total de incidencias.
