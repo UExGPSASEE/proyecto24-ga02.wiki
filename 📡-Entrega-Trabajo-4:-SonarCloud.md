@@ -214,12 +214,6 @@ este análisis se realizo para ver la mejora de cada repositorio y esto es lo qu
 
 podemoslos observar que las incidencias se reducieron ademas que Sonar cloud nos proporciona una grafica de las incidencias resueltas
 
-#####  Grafica  de incidencias resueltas 
-
-<img width="1360" alt="image" src="https://github.com/user-attachments/assets/e804562c-05b1-45aa-bffd-d798e86fd8eb" />
-
-
-como podemos observar la grafica nos dise como el repositorio hubo un cambio e observamos la renuncion de incidencias de ser 13 a ser 8 en pocas palbras reducimos 3 incidencias 
 
 ####  Grafica  de incidencias resueltas 
 
