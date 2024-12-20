@@ -332,15 +332,60 @@ Jesús Santiago Velasco
 
 🧾 Temas Tratados:
 
-* Inicio del Sprint 3
+* Inicio del Sprint 3 y 4 
 * Revisión de las HU si son posibles de realizar y eliminar  las que no son posibles 
 * Creación de las subtareas e tareas en jira 
-* Proyect libre del Sprint 3
+* Proyect libre del Sprint 3 y 4 
 * Modificación de Ramas en Git Hub
-* Planificación del sprint 3
+* Planificación del sprint 3 y 4 
 
 
 👏 Decisiones:
 
-* Viabilidad de las Historias de Usuario en el Sprint 3
+* Viabilidad de las Historias de Usuario en el Sprint 3 y. 4
 * Desglose en Tareas y Subtarea
+
+
+
+# 📅  Semana 10  (16 de Diciembre 2024 - 20 de Diciembre 2024 ) 
+
+### Reunión 1: 16 de Diciembre de 2024 (semana 10)
+👤 Participante:
+
+Jesús Santiago Velasco
+
+
+🧾 Temas Tratados:
+
+* Inicio del Sprint 5: Refactorización del código según SonarCloud.
+* Revisión de las incidencias reportadas por SonarCloud para evaluar su viabilidad y eliminación de las que no son posibles. Selección de nuevas incidencias a tratar.
+* Proyecto libre del Sprint 5 para la refactorización del código.
+* Creación de una rama para corregir las incidencias encontradas.
+* Planificación del Sprint 5.
+
+👏 Decisiones:
+
+* Viabilidad de las incidencias .
+* Desglose en tareas y sub-tareas para su correcta asignación y ejecución.
+
+### Reunión 2: 20 de Diciembre de 2024 (semana 10)
+
+👤 Participante:
+
+Jesús Santiago Velasco
+
+
+
+🧾 Temas Tratados:
+
+* Revisión del progreso del Sprint 5.
+* Análisis de las incidencias corregidas y su impacto en el código.
+* Evaluación de la calidad del código después de la refactorización según SonarCloud.
+* Identificación de nuevas incidencias emergentes tras la refactorización.
+* Planificación de las siguientes tareas y asignación de tareas pendientes.
+* Revisión del proyecto libre del Sprint 5 y ajustes finales antes de la entrega.
+👏 Decisiones:
+
+* Confirmación de que las incidencias corregidas han mejorado la calidad del código.
+* Se decide abordar nuevas incidencias emergentes y realizar ajustes adicionales en el código.
+* Se asignan tareas y sub-tareas para la siguiente fase del proyecto, con énfasis en mantener la calidad del código y cumplir con los objetivos del Sprint.
