@@ -199,7 +199,7 @@ Nos dirigimos ala paginación de wiki donde se configuró el sprint y como se de
 
 
 
-## 🤝 Reanálisis y Comparación
+## 🤝 Reanálisis (resultado final) y Comparación 
 
 
 ### Ejecutar un Nuevo Análisis
