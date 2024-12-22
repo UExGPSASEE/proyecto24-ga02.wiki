@@ -5,13 +5,13 @@
 ## 2.[👤 Información del Equipo de Trabajo GA02](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/%F0%9F%91%A4-Informaci%C3%B3n-del-Equipo-de-Trabajo-GA02)
 
 ## 3.[📊 Información del Proyecto PRACTICA_1](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/%F0%9F%93%8A-Informaci%C3%B3n-del-Proyecto-PRACTICA_1)
-#### [Actas de las reuniones de la Práctica_1, de la semana 1 hasta la semana 5](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/Actas-de-las-reuniones)
+##### [Actas de las reuniones de la Práctica_1, de la semana 1 hasta la semana 5](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/Actas-de-las-reuniones)
 
 ***
 
 
 ## 4.[📈 Informe de Jira](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/%F0%9F%93%88-Informe-de-Jira)
-#### [Actas de las reuniones de la Practica_2 , de la Semana 5 hasta la semana 6](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/Actas-de-las-reuniones#--semana-5---14-octubre-2024---18-octubre-2024-)
+##### [Actas de las reuniones de la Practica_2 , de la Semana 5 hasta la semana 6](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/Actas-de-las-reuniones#--semana-5---14-octubre-2024---18-octubre-2024-)
 
 ***
 
@@ -19,19 +19,19 @@
 
 #### [Actas de las reuniones de la Practica_3 , de la Semana 7 hasta la semana 9](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/Actas-de-las-reuniones#--semana-7---4-de-noviembre-2024---8-de-noviembre-2024-)
 
-#### [📂 Primer Sprint Creación de Usuario](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/%F0%9F%93%82-Primer-Sprint-Creaci%C3%B3n-de-Usuario)
+##### [📂 Primer Sprint Creación de Usuario](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/%F0%9F%93%82-Primer-Sprint-Creaci%C3%B3n-de-Usuario)
 
-#### [📂 Segundo Sprint Funcionalidad de Gestion](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/%F0%9F%93%82-Segundo-Sprint-Funcionalidad-de-Gestion)
+##### [📂 Segundo Sprint Funcionalidad de Gestion](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/%F0%9F%93%82-Segundo-Sprint-Funcionalidad-de-Gestion)
 
-#### [📂 Tercer Sprint Pagos e Contenido](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/%F0%9F%93%82-Tercer-Sprint-Pagos-e-Contenido)
+##### [📂 Tercer Sprint Pagos e Contenido](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/%F0%9F%93%82-Tercer-Sprint-Pagos-e-Contenido)
 
-#### [📂 Cuarto Sprint Experiencia de Usuario](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/%F0%9F%93%82-Cuarto-Sprint-Experiencia-de-Usuario)
+##### [📂 Cuarto Sprint Experiencia de Usuario](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/%F0%9F%93%82-Cuarto-Sprint-Experiencia-de-Usuario)
 
 ***
 
 
-## 7.[📡 Entrega Trabajo 4: SonarCloud](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/%F0%9F%93%A1-Entrega-Trabajo-4:-SonarCloud)
+## 6.[📡 Entrega Trabajo 4: SonarCloud](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/%F0%9F%93%A1-Entrega-Trabajo-4:-SonarCloud)
 
-#### [Actas de las reuniones de la Practica_4 , de la Semana 10 ](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/Actas-de-las-reuniones#--semana-10--16-de-diciembre-2024---20-de-diciembre-2024-)
+##### [Actas de las reuniones de la Practica_4 , de la Semana 10 ](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/Actas-de-las-reuniones#--semana-10--16-de-diciembre-2024---20-de-diciembre-2024-)
 
-#### [📁 Quinto Sprint Sonar_Cloud](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/%F0%9F%93%81-Quinto-Sprint-Sonar_Cloud)
+##### [📁 Quinto Sprint Sonar_Cloud](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/%F0%9F%93%81-Quinto-Sprint-Sonar_Cloud)
