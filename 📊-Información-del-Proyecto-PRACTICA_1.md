@@ -6,7 +6,7 @@
 
 ### Actas de Reunion 
 
-[Realice click aqui para ir alas Actas de reunión ]()
+[Realiza click aquí para ir alas Actas de reunión ](Actas de las reuniones)
 
 
 ### Links de La planificación de Proyect Libre en drive 
