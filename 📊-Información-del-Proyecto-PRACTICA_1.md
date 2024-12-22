@@ -405,12 +405,15 @@ Duración: 20 horas
 Requisitos cubiertos: 3
 Descripción: Este sprint cubrirá todo lo relacionado con la carga, actualización y visualización de contenidos multimedia, con filtros avanzados por género, tipo, y palabras clave.
 
-**IMAGEN DE LA PLANIFICACION DE LOS SPRINTS**  
-![image](https://github.com/user-attachments/assets/1b118fa3-edb7-4bef-be51-e7242cbd1fd1)
+**IMAGEN DE LA PLANIFICACION EN PROYECT PLANNING POR SPRINTS **  
+![image](https://github.com/user-attachments/assets/97b78cb5-6512-4e84-9793-9096e497bb90)
 
+
+**IMAGEN DE LA PLANIFICACION EN PROYECT PLANNING POR EPICAS **  
+![image](https://github.com/user-attachments/assets/0d44ce95-9aec-462b-8058-d5f8e265c5ba)
+![image](https://github.com/user-attachments/assets/74557d65-5b53-4724-8726-b7af7c760533)
 
 ## gráficos de aprovechamiento de recursos
-
 
 Product Owner
 
@@ -436,7 +439,7 @@ Programador Junior
 
 ![image](https://github.com/user-attachments/assets/6849f37b-576c-45e2-bcaa-2f411c015a4c)
 
-al momento de realizar el proyecto tendria un costo estimado de $10,285.00 euros como se ven las siguientes imágenes de proyect libre de los archivos  : 
+al momento de realizar el proyecto tendria un costo estimado de $4,184.00 euros como se ven las siguientes imágenes de proyect libre de los archivos  : 
 
 ![image](https://github.com/user-attachments/assets/0e0196ac-c2b1-4828-812d-bbf33cc1204d)
 
