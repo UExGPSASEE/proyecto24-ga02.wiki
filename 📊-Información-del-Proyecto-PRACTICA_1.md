@@ -4,7 +4,7 @@
 
 ##  Netflix
 
-### Links de La planificación de Proyectos Libre en drive 
+### Links de La planificación de Proyect Libre en drive 
 
 [Planificación por Sprint ](https://drive.google.com/file/d/17jcsw_vIDOofGA4AM3mep1zkgnP8hZSO/view?usp=drive_link )
 
