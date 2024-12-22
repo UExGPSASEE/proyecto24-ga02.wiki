@@ -6,7 +6,7 @@
 
 ### Actas de Reunion 
 
-[Realiza click aquí para ir alas Actas de reunión ](Actas de las reuniones)
+[Realiza click aquí para ir alas Actas de reunión ](https://github.com/UExGPSASEE/proyecto24-ga02/wiki/Actas-de-las-reuniones)
 
 
 ### Links de La planificación de Proyect Libre en drive 
