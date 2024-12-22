@@ -1,7 +1,10 @@
 ### Universidad de Extremadura - Politécnica
 
 📍 Av. de la Universidad, 10003 Cáceres, España
-Proyecto de Gestión de Proyectos - 2024
+ Proyecto de la Materia GPS - 2024
+ Maestros : 
+*  José Manuel García Alonso
+*  Javier Berrocal
 
 
 ***
