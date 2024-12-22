@@ -439,6 +439,8 @@ Programador Junior
 
 ## Calculo del coste del Proyecto 
 
+El costo del proyecto se ha definido únicamente en términos de la mano de obra debido a la limitación de tiempo disponible. Dado que debemos desarrollar todos los aspectos del proyecto desde cero, no fue posible incluir otros costos adicionales en esta fase. Para simplificar el cálculo, hemos centrado la estimación únicamente en el esfuerzo requerido para la ejecución y desarrollo del proyecto.
+
 ![image](https://github.com/user-attachments/assets/352ea41d-d025-43e5-92c2-34151a87ef4d)
 
 ![image](https://github.com/user-attachments/assets/6849f37b-576c-45e2-bcaa-2f411c015a4c)
