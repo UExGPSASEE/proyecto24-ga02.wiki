@@ -18,7 +18,7 @@ La creación de una plataforma de streaming como Netflix responde a la creciente
 Para destacar en un mercado competitivo, Netflix se enfoca en mejorar la experiencia del usuario mediante recomendaciones personalizadas basadas en hábitos de visualización y una interfaz intuitiva que facilita la navegación y búsqueda de contenido relevante. La plataforma está diseñada para adaptarse rápidamente a las tendencias emergentes, garantizando escalabilidad y flexibilidad en un entorno de consumo en constante evolución. Además, Netflix se asegura de mantener una experiencia homogénea y de alta calidad en todos los dispositivos, integrándose sin problemas en smartphones, tablets, televisores y computadoras, para cumplir las expectativas de una audiencia diversa que busca entretenimiento digital accesible y personalizado.
 
 
-# 📦 Definición de los Requisitos
+# 📦 Definición de los Requisitos (HU)
 
 ***
 
@@ -249,7 +249,11 @@ Criterios de Aceptación:
 
 ## 🤝 Relaciones entre requisitos
 
-> ### Faltan diagrama  con las relaciones entre requisitos
+###  diagrama de las relaciones entre requisitos
+
+![image](https://github.com/user-attachments/assets/2c2c38de-090d-4c27-8978-17ef5f10206b)
+
+
 
 la relación entre los requisitos en épicos y las historias de usuario está fundamentada en la creación de un entorno que prioriza la usabilidad, la seguridad y la flexibilidad, asegurando así que tanto usuarios como administradores puedan interactuar con la plataforma de manera efectiva y satisfactoria.
 
